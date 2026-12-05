@@ -1,0 +1,21 @@
+[gd_scene load_steps=5 format=3 uid="uid://bhr0jh4hjj6ji"]
+
+[ext_resource type="Script" path="res://demo/demo_controller.gd" id="1_world"]
+[ext_resource type="Script" path="res://demo/demo_camera.gd" id="2_camera"]
+[ext_resource type="Script" path="res://addons/metro_npc_generator/core/npc_manager.gd" id="3_manager"]
+[ext_resource type="PackedScene" path="res://demo/demo_ui.tscn" id="4_ui"]
+
+[node name="DemoWorld" type="Node2D"]
+script = ExtResource("1_world")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(1.5, 1.5)
+script = ExtResource("2_camera")
+
+[node name="NpcManager" type="Node2D" parent="."]
+script = ExtResource("3_manager")
+
+[node name="UI" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="DemoUI" parent="UI" instance=ExtResource("4_ui")]

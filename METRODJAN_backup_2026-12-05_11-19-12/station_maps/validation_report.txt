@@ -1,0 +1,15 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS abay bodies=399 shapes=399 spawn=(-2.95, 1.15, -0.000001) ray=1.10000002384186 edge_y=1.10500001907349 landed=2.00011920928955 floor_ok=true drop_ok=true edge_ok=true
+PASS alatau bodies=192 shapes=192 spawn=(-2.95, 1.15, 0.0) ray=1.10000014305115 edge_y=1.10000014305115 landed=1.9988112449646 floor_ok=true drop_ok=true edge_ok=true
+PASS almaly bodies=158 shapes=158 spawn=(-2.95, 1.15, 0.0) ray=1.10399997234344 edge_y=1.12000012397766 landed=2.00366020202637 floor_ok=true drop_ok=true edge_ok=true
+PASS auezov bodies=177 shapes=177 spawn=(-2.95, 1.15, 0.0) ray=1.10000002384186 edge_y=1.10000002384186 landed=2.00011920928955 floor_ok=true drop_ok=true edge_ok=true
+PASS baiqonyr bodies=87 shapes=87 spawn=(-2.95, 1.15, -0.000002) ray=1.10000002384186 edge_y=1.10000014305115 landed=2.00000762939453 floor_ok=true drop_ok=true edge_ok=true
+PASS bauyrjan bodies=256 shapes=256 spawn=(-2.95, 1.15, 0.0) ray=1.15999984741211 edge_y=1.16400003433228 landed=2.05999755859375 floor_ok=true drop_ok=true edge_ok=true
+PASS moskva bodies=194 shapes=194 spawn=(-2.95, 1.15, 0.0) ray=1.12000000476837 edge_y=1.12000000476837 landed=2.0181188583374 floor_ok=true drop_ok=true edge_ok=true
+PASS qalqaman bodies=283 shapes=283 spawn=(-2.95, 1.15, 0.0) ray=1.10179996490479 edge_y=1.10549998283386 landed=2.00162386894226 floor_ok=true drop_ok=true edge_ok=true
+PASS raiymbek bodies=8 shapes=8 spawn=(-2.95, 1.15, 0.0) ray=1.10000002384186 edge_y=1.10000002384186 landed=1.99944925308228 floor_ok=true drop_ok=true edge_ok=true
+PASS sairan bodies=248 shapes=248 spawn=(-2.95, 1.15, 0.0) ray=1.10400009155273 edge_y=1.10700011253357 landed=2.00397133827209 floor_ok=true drop_ok=true edge_ok=true
+PASS saryarqa bodies=297 shapes=297 spawn=(-2.95, 1.15, 0.0) ray=1.10600006580353 edge_y=1.10600018501282 landed=2.00614857673645 floor_ok=true drop_ok=true edge_ok=true
+PASS zhibek bodies=589 shapes=589 spawn=(-2.95, 1.15, 0.0) ray=1.10000026226044 edge_y=1.10399985313416 landed=2.00011920928955 floor_ok=true drop_ok=true edge_ok=true
+VALIDATED 12 maps, failures=0

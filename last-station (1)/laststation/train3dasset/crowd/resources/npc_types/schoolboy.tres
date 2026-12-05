@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CrowdType" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://crowd/scripts/crowd_type.gd" id="1_jqb35"]
+
+[resource]
+script = ExtResource("1_jqb35")
+id = &"schoolboy"
+display_name = "Школьник с колонкой"
+generator_model_id = &"schoolboy"
+base_damage = 8.0
+aura_radius = 120.0
+aura_damage_per_second = 1.0
+skin_variants = 10
+upper_variants = 20
+lower_variants = 20

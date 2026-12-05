@@ -1,0 +1,231 @@
+[gd_scene load_steps=15 format=3]
+
+[ext_resource type="PackedScene" path="res://ZZ_Bay_Module.tscn" id="1_bay"]
+
+[sub_resource type="StandardMaterial3D" id="Mat_hall_floor"]
+albedo_color = Color(0.5, 0.49, 0.46, 1)
+roughness = 0.55
+
+[sub_resource type="StandardMaterial3D" id="Mat_pit"]
+albedo_color = Color(0.3, 0.3, 0.31, 1)
+roughness = 0.9
+
+[sub_resource type="StandardMaterial3D" id="Mat_ballast"]
+albedo_color = Color(0.11, 0.11, 0.115, 1)
+roughness = 0.95
+
+[sub_resource type="StandardMaterial3D" id="Mat_tactile"]
+albedo_color = Color(0.16, 0.16, 0.17, 1)
+roughness = 0.85
+
+[sub_resource type="StandardMaterial3D" id="Mat_rail"]
+albedo_color = Color(0.42, 0.42, 0.44, 1)
+roughness = 0.4
+metallic = 0.2
+
+[sub_resource type="StandardMaterial3D" id="Mat_endwall"]
+albedo_color = Color(0.5, 0.47, 0.43, 1)
+roughness = 0.9
+
+[sub_resource type="BoxMesh" id="Box_platform"]
+size = Vector3(9.4, 0.2, 78)
+material = SubResource("Mat_hall_floor")
+
+[sub_resource type="BoxMesh" id="Box_pitfloor"]
+size = Vector3(3.4, 0.2, 78)
+material = SubResource("Mat_ballast")
+
+[sub_resource type="BoxMesh" id="Box_edgewall"]
+size = Vector3(0.21, 1, 78)
+material = SubResource("Mat_pit")
+
+[sub_resource type="BoxMesh" id="Box_footing"]
+size = Vector3(1.2, 1.2, 78)
+material = SubResource("Mat_pit")
+
+[sub_resource type="BoxMesh" id="Box_tactile"]
+size = Vector3(0.4, 0.02, 78)
+material = SubResource("Mat_tactile")
+
+[sub_resource type="BoxMesh" id="Box_rail"]
+size = Vector3(0.1, 0.15, 78)
+material = SubResource("Mat_rail")
+
+[sub_resource type="Environment" id="Env_hall"]
+background_mode = 1
+background_color = Color(0.012, 0.014, 0.017, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.54, 0.52, 1)
+ambient_light_energy = 0.22
+tonemap_mode = 3
+tonemap_exposure = 0.78
+glow_enabled = true
+glow_intensity = 0.15
+glow_bloom = 0.02
+glow_hdr_threshold = 1.2
+
+[node name="ZZ_Hall" type="Node3D"]
+
+[node name="Bays" type="Node3D" parent="."]
+
+[node name="Bay_01" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, -36)
+
+[node name="Floor" parent="Bays/Bay_01"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_01"]
+environment = SubResource("Env_hall")
+[node name="Bay_02" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, -30)
+
+[node name="Floor" parent="Bays/Bay_02"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_02"]
+environment = SubResource("Env_hall")
+[node name="Bay_03" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, -24)
+
+[node name="Floor" parent="Bays/Bay_03"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_03"]
+environment = SubResource("Env_hall")
+[node name="Bay_04" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, -18)
+
+[node name="Floor" parent="Bays/Bay_04"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_04"]
+environment = SubResource("Env_hall")
+[node name="Bay_05" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, -12)
+
+[node name="Floor" parent="Bays/Bay_05"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_05"]
+environment = SubResource("Env_hall")
+[node name="Bay_06" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, -6)
+
+[node name="Floor" parent="Bays/Bay_06"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_06"]
+environment = SubResource("Env_hall")
+[node name="Bay_07" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, 0)
+
+[node name="Floor" parent="Bays/Bay_07"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_07"]
+environment = SubResource("Env_hall")
+[node name="Bay_08" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, 6)
+
+[node name="Floor" parent="Bays/Bay_08"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_08"]
+environment = SubResource("Env_hall")
+[node name="Bay_09" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, 12)
+
+[node name="Floor" parent="Bays/Bay_09"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_09"]
+environment = SubResource("Env_hall")
+[node name="Bay_10" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, 18)
+
+[node name="Floor" parent="Bays/Bay_10"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_10"]
+environment = SubResource("Env_hall")
+[node name="Bay_11" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, 24)
+
+[node name="Floor" parent="Bays/Bay_11"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_11"]
+environment = SubResource("Env_hall")
+[node name="Bay_12" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, 30)
+
+[node name="Floor" parent="Bays/Bay_12"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_12"]
+environment = SubResource("Env_hall")
+[node name="Bay_13" parent="Bays" instance=ExtResource("1_bay")]
+position = Vector3(0, 0, 36)
+
+[node name="Floor" parent="Bays/Bay_13"]
+visible = false
+
+[node name="WorldEnvironment" parent="Bays/Bay_13"]
+environment = SubResource("Env_hall")
+
+[node name="Platform" type="Node3D" parent="."]
+
+[node name="Floor" type="MeshInstance3D" parent="Platform"]
+position = Vector3(-2.3, -0.1, 0)
+mesh = SubResource("Box_platform")
+
+[node name="EdgeFascia" type="MeshInstance3D" parent="Platform"]
+position = Vector3(2.285, -0.7, 0)
+mesh = SubResource("Box_edgewall")
+
+[node name="TactileStrip" type="MeshInstance3D" parent="Platform"]
+position = Vector3(2.15, 0.01, 0)
+mesh = SubResource("Box_tactile")
+
+[node name="PitFloor" type="MeshInstance3D" parent="."]
+position = Vector3(4.1, -1.3, 0)
+mesh = SubResource("Box_pitfloor")
+
+[node name="PitRightFooting" type="MeshInstance3D" parent="."]
+position = Vector3(6.4, -0.6, 0)
+mesh = SubResource("Box_footing")
+
+[node name="Track" type="Node3D" parent="."]
+
+[node name="Rail_Left" type="MeshInstance3D" parent="Track"]
+position = Vector3(3.338, -1.125, 0)
+mesh = SubResource("Box_rail")
+
+[node name="Rail_Right" type="MeshInstance3D" parent="Track"]
+position = Vector3(4.862, -1.125, 0)
+mesh = SubResource("Box_rail")
+
+[node name="EndWall" type="CSGCombiner3D" parent="."]
+material_override = SubResource("Mat_endwall")
+use_collision = false
+
+[node name="Wall" type="CSGBox3D" parent="EndWall"]
+position = Vector3(0, 3.4, -39.2)
+size = Vector3(14, 9.6, 0.4)
+material = SubResource("Mat_endwall")
+
+[node name="PortalCut" type="CSGPolygon3D" parent="EndWall"]
+position = Vector3(4.1, 0, -38.9)
+mode = 0
+depth = 0.8
+polygon = PackedVector2Array(-1.7, -1.2, 1.7, -1.2, 1.7, 1.3, 1.6855, 1.5219, 1.6421, 1.74, 1.5706, 1.9506, 1.4722, 2.15, 1.3487, 2.3349, 1.2021, 2.5021, 1.0349, 2.6487, 0.85, 2.7722, 0.6506, 2.8706, 0.44, 2.9421, 0.2219, 2.9855, 0, 3, -0.2219, 2.9855, -0.44, 2.9421, -0.6506, 2.8706, -0.85, 2.7722, -1.0349, 2.6487, -1.2021, 2.5021, -1.3487, 2.3349, -1.4722, 2.15, -1.5706, 1.9506, -1.6421, 1.74, -1.6855, 1.5219, -1.7, 1.3)
+operation = 2
+
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(0, 2.7, 43.5)
+rotation_degrees = Vector3(3, 0, 0)
+current = true
+fov = 68.0
+near = 0.1
+far = 150.0

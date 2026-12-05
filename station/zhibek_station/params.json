@@ -1,0 +1,191 @@
+{
+  "meta": {
+    "station": "Zhibek Zholy, Almaty Metro",
+    "units": "meters",
+    "note": "All dimensions in meters. [C] confirmed by sources, [E] estimated from photos. See README.md."
+  },
+
+  "station": {
+    "length": 104.0,
+    "platform_width": 19.8,
+    "track_spacing": 25.0,
+    "depth": 30.0
+  },
+
+  "central_hall": {
+    "width": 9.0,
+    "spring_height": 4.6,
+    "crown_height": 7.0,
+    "vault_thickness": 0.3,
+    "vault_segments": 96
+  },
+
+  "pylons": {
+    "thickness": 3.0,
+    "pier_width": 2.2,
+    "bays_per_side": 20,
+    "arch_width": 3.0,
+    "arch_spring_height": 2.5,
+    "arch_crown_height": 4.0,
+    "frame_width": 0.4,
+    "frame_projection": 0.035,
+    "baseboard_height": 0.6,
+    "baseboard_projection": 0.03,
+    "arch_segments": 32
+  },
+
+  "side_halls": {
+    "inner_wall": 7.5,
+    "outer_wall": 15.5,
+    "width": 8.0,
+    "spring_height": 4.6,
+    "crown_height": 6.4,
+    "vault_segments": 72,
+    "platform_edge": 9.9,
+    "platform_strip_width": 2.4,
+    "track_center": 12.5,
+    "gauge": 1.52,
+    "rail_top_z": -1.1,
+    "rail_height": 0.17,
+    "rail_foot_width": 0.15,
+    "rail_head_width": 0.075,
+    "track_bed_z": -1.43,
+    "sleeper_spacing": 0.55,
+    "sleeper_length": 2.6,
+    "sleeper_width": 0.25,
+    "sleeper_height": 0.16,
+    "tunnel_length": 18.0,
+    "tunnel_spring": 1.5,
+    "tunnel_radius": 2.75,
+    "tunnel_segments": 40,
+    "track_wall_tile_height": 3.2
+  },
+
+  "cornice": {
+    "z_bottom": 4.4,
+    "height": 0.42,
+    "projection": 0.3,
+    "led_offset_z": 0.1,
+    "led_width": 0.06
+  },
+
+  "ribs": {
+    "radii": [1.62, 1.9, 2.18, 2.46, 2.74, 3.02, 3.3],
+    "width": 0.024,
+    "depth": 0.006,
+    "base_z": 0.72,
+    "vertical_rise_factor": 0.95,
+    "max_rise": 2.05,
+    "segments": 26
+  },
+
+  "floor": {
+    "tile_size": 0.6,
+    "texture_meters": 3.3941125497,
+    "medallion_diameter": 5.0,
+    "medallion_spacing": 20.0,
+    "medallion_count": 5,
+    "medallion_offset_z": 0.002,
+    "border_width": 0.6,
+    "border_inset": 0.75,
+    "border_offset_z": 0.002,
+    "roughness": 0.16
+  },
+
+  "end_panel": {
+    "y": -52.0,
+    "width": 8.6,
+    "height": 4.45,
+    "medallion_diameter": 3.6,
+    "offset": 0.02,
+    "texture_width_px": 4096,
+    "texture_height_px": 2136
+  },
+
+  "stairs": {
+    "y_start": 52.0,
+    "steps": 25,
+    "rise": 0.15,
+    "tread": 0.3,
+    "width": 8.4,
+    "opening_spring": 2.6,
+    "opening_crown": 4.4,
+    "landing_length": 4.0,
+    "corridor_length": 14.0,
+    "vault_spring": 4.6,
+    "vault_crown": 7.0
+  },
+
+  "chandeliers": {
+    "count": 14,
+    "globe_diameter": 0.9,
+    "globe_center_z": 4.55,
+    "ring_diameter": 0.96,
+    "rod_radius": 0.012,
+    "emission_strength": 45.0,
+    "color_temp_k": 3800
+  },
+
+  "materials": {
+    "cream_tile": [226, 208, 164],
+    "rib_dark": [59, 42, 30],
+    "marble_dark": [58, 37, 23],
+    "marble_vein": [107, 74, 51],
+    "marble_black": [24, 22, 21],
+    "marble_white": [232, 229, 222],
+    "bronze": [176, 138, 74],
+    "steel": [200, 200, 200],
+    "vault_white": [248, 247, 242],
+    "granite_light": [214, 196, 170],
+    "granite_dark": [92, 66, 50],
+    "floor_roughness": 0.09,
+    "marble_roughness": 0.12,
+    "bronze_roughness": 0.3,
+    "steel_roughness": 0.25,
+    "wall_roughness": 0.25,
+    "vault_roughness": 0.5
+  },
+
+  "lighting": {
+    "world_strength": 0.004,
+    "vault_area_power": 320.0,
+    "vault_area_size": 5.0,
+    "vault_area_z": 6.25,
+    "vault_area_color_k": 4300,
+    "side_area_power": 300.0,
+    "side_area_z": 5.6,
+    "cornice_led_strength": 2.2,
+    "side_tube_length": 2.2,
+    "side_tube_spacing": 10.0,
+    "side_tube_radius": 0.05,
+    "stair_area_power": 260.0,
+    "panel_area_power": 180.0,
+    "exposure": -0.95
+  },
+
+  "render": {
+    "engine": "CYCLES",
+    "device": "CPU",
+    "samples": 128,
+    "preview_samples": 48,
+    "width": 1920,
+    "height": 1080,
+    "preview_width": 960,
+    "preview_height": 540,
+    "denoise": true,
+    "max_bounces": 6,
+    "clamp_indirect": 4.0,
+    "view_transform": "AgX"
+  },
+
+  "cameras": {
+    "lens": 24.0,
+    "eye_height": 1.55,
+    "hall_axis": {"loc": [0.0, 44.0, 1.55], "target": [0.0, -52.0, 3.2]},
+    "end_wall": {"loc": [0.0, -24.0, 1.55], "target": [0.0, -52.0, 3.0]},
+    "side_hall": {"loc": [8.6, -18.0, 1.55], "target": [8.6, 50.0, 2.2]},
+    "stairs": {"loc": [0.0, 43.0, 1.9], "target": [0.0, 61.0, 3.8]},
+    "overview": {"loc": [-2.4, 39.0, 1.9], "target": [2.0, 4.0, 3.0]},
+    "top_ortho": {"loc": [0.0, 0.0, 60.0], "target": [0.0, 0.0, 0.0], "ortho_scale": 108.0}
+  }
+}

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CrowdType" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://crowd/scripts/crowd_type.gd" id="1_jrrad"]
+
+[resource]
+script = ExtResource("1_jrrad")
+id = &"babushka"
+display_name = "Бабушка"
+generator_model_id = &"babushka"
+base_damage = 14.0
+aura_radius = 72.0
+aura_damage_per_second = 1.2
+skin_variants = 10
+upper_variants = 20
+lower_variants = 20

@@ -1,0 +1,4 @@
+PASS atlas 512×1216 / 122 RGBA frames / sole y=57 / 19 GIFs / 4 preview sheets
+Godot Engine v4.7.2.stable.arch_linux.ed1daf0bf (2026-08-17 01:18:38 UTC) - https://godotengine.org
+
+GODOT_PASS 19 clips / 122 textures / all states and directions

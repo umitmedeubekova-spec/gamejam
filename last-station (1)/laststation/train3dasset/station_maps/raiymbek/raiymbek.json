@@ -1,0 +1,45 @@
+{
+  "slug": "raiymbek",
+  "source": "res://metro_station_raiymbek/raiymbek_batyr_station.glb",
+  "glb": "res://station_maps/raiymbek/raiymbek.glb",
+  "godot_spawn": [
+    0.0,
+    0.05,
+    0.0
+  ],
+  "bounds_blender_min": [
+    -7.0,
+    -40.0,
+    0.0
+  ],
+  "bounds_blender_max": [
+    7.0,
+    40.0,
+    7.0
+  ],
+  "platform_slabs": 1,
+  "edge_guards": 0,
+  "collision_meshes": 9,
+  "note": "Already game-ready GLB from the base project; collision baked with nine -col bodies.",
+  "normalization": {
+    "rotation_y_deg": 0,
+    "translation": [
+      -5.65,
+      1.1,
+      -0.0
+    ],
+    "platform_edge_x": -1.45,
+    "floor_y": 1.1,
+    "cut_x": -5.45,
+    "spawn": [
+      -2.95,
+      1.1500000000000001,
+      0.0
+    ],
+    "long_axis": "Z",
+    "platform_width": 8.4,
+    "platform_length": 80.0,
+    "platform_source": "Platform",
+    "scale": 1.0
+  }
+}

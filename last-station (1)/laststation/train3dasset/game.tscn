@@ -1,0 +1,277 @@
+[gd_scene format=3 uid="uid://qk0eycxp8qtp"]
+
+[ext_resource type="Script" uid="uid://ktdxnjmer7tm" path="res://game.gd" id="1_game"]
+[ext_resource type="PackedScene" uid="uid://citm8q28xi7yy" path="res://metro_train_4cars.glb" id="2_train"]
+[ext_resource type="PackedScene" path="res://characters/student/student.tscn" id="3_student"]
+[ext_resource type="Script" uid="uid://dg3n8xlwt2p6i" path="res://atmosphere.gd" id="4_atmosphere"]
+[ext_resource type="PackedScene" uid="uid://omiimlxp2vaj" path="res://metro_station_raiymbek/raiymbek_batyr_station.glb" id="5_station"]
+[ext_resource type="Script" uid="uid://b23b77284lj25" path="res://metro_station_raiymbek/station_lighting.gd" id="6_lighting"]
+[ext_resource type="Script" uid="uid://rx2lcnupbo5x" path="res://train_lighting.gd" id="7_trainlight"]
+[ext_resource type="Script" uid="uid://buhhymbbg10li" path="res://station_escalators.gd" id="8_escalators"]
+[ext_resource type="PackedScene" path="res://metro_station_raiymbek/pillar_bench_ring.tscn" id="9_pillar_bench"]
+[ext_resource type="Script" uid="uid://cnrm2fb6otxxt" path="res://opposite_train.gd" id="10_opposite"]
+[ext_resource type="PackedScene" path="res://metro_station_raiymbek/waiting_passengers.tscn" id="11_passengers"]
+[ext_resource type="Script" uid="uid://unkxq56pkh7t" path="res://crowd/scripts/crowd_spawner.gd" id="12_spawner"]
+[ext_resource type="Script" uid="uid://bj3f8616wyun0" path="res://crowd/scripts/crowd_ride_controller.gd" id="13_ride"]
+[ext_resource type="Script" uid="uid://3b0f0f1ctp1r" path="res://crowd/scripts/crowd_debug_overlay.gd" id="14_overlay"]
+[ext_resource type="PackedScene" path="res://crowd/scenes/NPC.tscn" id="15_npc"]
+[ext_resource type="Resource" uid="uid://cb32rdb8jxrif" path="res://crowd/resources/crowds/normal_ride.tres" id="16_normal"]
+[ext_resource type="Resource" uid="uid://ca0gis5c3wbrn" path="res://crowd/resources/crowds/survival.tres" id="17_survival"]
+[ext_resource type="Resource" uid="uid://bir8ibp771cir" path="res://crowd/resources/stations/almaty_route.tres" id="18_route"]
+
+[ext_resource type="Script" path="res://survival/platform_power_banks.gd" id="survival_power_banks"]
+[ext_resource type="Script" path="res://dialogue/algorithm_scenarios.gd" id="algorithm_scenarios"]
+[ext_resource type="Script" path="res://survival/player_stats.gd" id="survival_stats"]
+[ext_resource type="Script" path="res://survival/headphone_system.gd" id="survival_headphones"]
+[ext_resource type="Script" path="res://survival/damage_system.gd" id="survival_damage"]
+[ext_resource type="Script" path="res://survival/survival_hud.gd" id="survival_hud"]
+[ext_resource type="Script" path="res://survival/game_over.gd" id="survival_game_over"]
+
+[sub_resource type="Environment" id="Environment_game"]
+resource_local_to_scene = true
+background_mode = 1
+background_color = Color(0.008, 0.009, 0.012, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.54, 0.52, 1)
+ambient_light_energy = 0.53
+tonemap_mode = 3
+ssr_enabled = true
+ssr_max_steps = 32
+ssr_depth_tolerance = 0.4
+ssao_enabled = true
+ssao_radius = 1.05
+ssao_intensity = 0.75
+ssao_power = 1.2
+glow_enabled = true
+glow_intensity = 0.23
+glow_bloom = 0.025
+glow_hdr_threshold = 1.1
+fog_enabled = true
+fog_light_color = Color(0.29, 0.3, 0.3, 1)
+fog_light_energy = 0.75
+fog_density = 0.004
+fog_sky_affect = 0.0
+volumetric_fog_enabled = true
+volumetric_fog_density = 0.008
+volumetric_fog_albedo = Color(0.85, 0.88, 0.94, 1)
+volumetric_fog_length = 40.0
+
+[node name="Main" type="Node3D" unique_id=1275535972]
+script = ExtResource("1_game")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="." unique_id=156146219]
+environment = SubResource("Environment_game")
+
+[node name="Atmosphere" type="Node3D" parent="." unique_id=68880514]
+script = ExtResource("4_atmosphere")
+
+[node name="Train" parent="." unique_id=1771797117 instance=ExtResource("2_train")]
+script = ExtResource("7_trainlight")
+
+[node name="OppositeTrain" type="Node3D" parent="." unique_id=1179752805]
+transform = Transform3D(-1, 0, 0, 0, 1, 0, 0, 0, -1, -11.33, 0, 0)
+script = ExtResource("10_opposite")
+
+[node name="TrainModel" parent="OppositeTrain" unique_id=1881319783 instance=ExtResource("2_train")]
+
+[node name="Escalators" type="Node3D" parent="." unique_id=418760794]
+script = ExtResource("8_escalators")
+
+[node name="Station" parent="." unique_id=1006667357 instance=ExtResource("5_station")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -5.6498585, 1.082163, -0.022918224)
+script = ExtResource("6_lighting")
+
+[node name="Passengers" parent="Station" unique_id=1522572754 instance=ExtResource("11_passengers")]
+
+[node name="PillarBench_02" parent="Station" unique_id=954806640 instance=ExtResource("9_pillar_bench")]
+transform = Transform3D(1, 0, 0, 0, 0.591085, 0, 0, 0, 1, 0, 0, -20)
+
+[node name="PillarBench_04" parent="Station" unique_id=2061246353 instance=ExtResource("9_pillar_bench")]
+transform = Transform3D(1, 0, 0, 0, 0.601489, 0, 0, 0, 1, 0, 0, -4)
+
+[node name="PillarBench_06" parent="Station" unique_id=1311009134 instance=ExtResource("9_pillar_bench")]
+transform = Transform3D(1, 0, 0, 0, 0.613588, 0, 0, 0, 1, 0, 0, 12)
+
+[node name="PillarBench_08" parent="Station" unique_id=2115115576 instance=ExtResource("9_pillar_bench")]
+transform = Transform3D(1, 0, 0, 0, 0.588963, 0, 0, 0, 1, 0, 0, 28)
+
+[node name="Student" parent="." unique_id=420177913 instance=ExtResource("3_student")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.16, 34)
+
+[node name="Camera3D" type="Camera3D" parent="." unique_id=517974251]
+transform = Transform3D(-4.37114e-08, -0.707107, 0.707107, 0, 0.707107, 0.707107, -1, 3.09086e-08, -3.09086e-08, 6.39, 8.5, 34)
+fov = 37.85
+near = 0.15
+far = 160.0
+
+[node name="HUD" type="CanvasLayer" parent="." unique_id=1336217474]
+
+[node name="Progress" type="Label" parent="HUD" unique_id=122151724]
+offset_left = 28.0
+offset_top = 20.0
+offset_right = 720.0
+offset_bottom = 50.0
+theme_override_colors/font_color = Color(0.72, 0.78, 0.88, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.035, 0.045, 0.9)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 18
+text = "CAR 1 / 4"
+
+[node name="Prompt" type="Label" parent="HUD" unique_id=407170728]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -104.0
+offset_bottom = -72.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.93, 0.97, 1, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.035, 0.045, 0.9)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+
+[node name="Hint" type="Label" parent="HUD" unique_id=1647161163]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = -44.0
+offset_right = 900.0
+offset_bottom = -16.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.62, 0.68, 0.78, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.035, 0.045, 0.9)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 15
+text = "WASD  move     Shift  sprint     E  doors     F  sit     Q  headphones     R  restart     Esc  save & menu"
+
+[node name="Tune" type="Label" parent="HUD" unique_id=1036798823]
+visible = false
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -440.0
+offset_top = -70.0
+offset_right = -28.0
+offset_bottom = -44.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.52, 0.58, 0.68, 1)
+theme_override_font_sizes/font_size = 14
+text = "near side 6%   ceiling 0%      [  ]   ,  ."
+horizontal_alignment = 2
+
+[node name="Banner" type="Label" parent="HUD" unique_id=1467459908]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.6, 1, 0.85, 1)
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+vertical_alignment = 1
+
+[node name="CrowdNPCs" type="Node3D" parent="." unique_id=267069214]
+
+[node name="StationNPCs" type="Node3D" parent="." unique_id=1173225631]
+
+[node name="CrowdSpawner" type="Node" parent="." unique_id=1616357067]
+script = ExtResource("12_spawner")
+profile = ExtResource("16_normal")
+npc_scene = ExtResource("15_npc")
+station_extra_npcs = 300
+station_boarding_share = 0.72
+
+[node name="CrowdRide" type="Node" parent="." unique_id=233606034]
+script = ExtResource("13_ride")
+normal_profile = ExtResource("16_normal")
+survival_profile = ExtResource("17_survival")
+route = ExtResource("18_route")
+
+[node name="CrowdHUD" type="CanvasLayer" parent="." unique_id=134418029]
+
+[node name="CrowdInfo" type="Label" parent="CrowdHUD" unique_id=2022293357]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -680.0
+offset_top = 14.0
+offset_right = -28.0
+offset_bottom = 44.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.55, 0.96, 1, 1)
+theme_override_colors/font_outline_color = Color(0.02, 0.035, 0.045, 0.9)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 18
+text = "Поезд прибывает — двери откроются"
+horizontal_alignment = 2
+
+[node name="CrowdHint" type="Label" parent="CrowdHUD" unique_id=1255716661]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -700.0
+offset_top = -44.0
+offset_right = -28.0
+offset_bottom = -16.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.62, 0.68, 0.78, 1)
+theme_override_font_sizes/font_size = 14
+text = "F3 отладка   F4 следующая станция   F6 выживание"
+horizontal_alignment = 2
+
+[node name="CrowdDebug" type="CanvasLayer" parent="." unique_id=1846402746]
+layer = 100
+visible = false
+script = ExtResource("14_overlay")
+
+[node name="Panel" type="PanelContainer" parent="CrowdDebug" unique_id=890416254]
+offset_left = 28.0
+offset_top = 100.0
+offset_right = 690.0
+offset_bottom = 276.0
+
+[node name="Margin" type="MarginContainer" parent="CrowdDebug/Panel" unique_id=635232729]
+layout_mode = 2
+theme_override_constants/margin_left = 12
+theme_override_constants/margin_top = 10
+theme_override_constants/margin_right = 12
+theme_override_constants/margin_bottom = 10
+
+[node name="Label" type="Label" parent="CrowdDebug/Panel/Margin" unique_id=870637130]
+layout_mode = 2
+theme_override_colors/font_color = Color(0.78, 0.95, 0.92, 1)
+theme_override_font_sizes/font_size = 15
+text = "Отладка"
+
+[node name="PlayerStats" type="Node" parent="."]
+script = ExtResource("survival_stats")
+
+[node name="HeadphoneSystem" type="Node" parent="PlayerStats"]
+script = ExtResource("survival_headphones")
+
+[node name="DamageSystem" type="Node" parent="."]
+script = ExtResource("survival_damage")
+
+[node name="SurvivalHUD" type="Control" parent="HUD"]
+process_mode = 3
+script = ExtResource("survival_hud")
+
+[node name="GameOver" type="CanvasLayer" parent="."]
+process_mode = 3
+script = ExtResource("survival_game_over")
+
+[node name="PlatformPowerBanks" type="Node" parent="."]
+script = ExtResource("survival_power_banks")
+
+[node name="AlgorithmScenarios" type="Node" parent="."]
+script = ExtResource("algorithm_scenarios")

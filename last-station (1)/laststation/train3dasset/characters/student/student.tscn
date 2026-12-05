@@ -1,0 +1,38 @@
+[gd_scene load_steps=7 format=3]
+
+[ext_resource type="Script" path="res://characters/student/student.gd" id="1_script"]
+[ext_resource type="SpriteFrames" path="res://characters/student/student_frames.tres" id="2_frames"]
+
+[ext_resource type="Shader" path="res://characters/student/commuter.gdshader" id="3_ink"]
+[ext_resource type="Texture2D" path="res://characters/student/student_sheet.png" id="4_sheet"]
+
+[sub_resource type="ShaderMaterial" id="CommuterInk"]
+shader = ExtResource("3_ink")
+shader_parameter/sheet = ExtResource("4_sheet")
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_body"]
+radius = 0.35
+height = 1.8
+
+[node name="Student" type="CharacterBody3D"]
+collision_layer = 2
+floor_snap_length = 0.3
+script = ExtResource("1_script")
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_body")
+
+[node name="Sprite" type="AnimatedSprite3D" parent="."]
+pixel_size = 0.028
+material_override = SubResource("CommuterInk")
+double_sided = true
+alpha_cut = 1
+texture_filter = 0
+cast_shadow = 2
+sprite_frames = ExtResource("2_frames")
+animation = &"idle_front"
+autoplay = "idle_front"
+
+[node name="BlobShadow" type="MeshInstance3D" parent="."]
+cast_shadow = 0

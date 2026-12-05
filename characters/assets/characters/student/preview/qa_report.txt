@@ -1,0 +1,4 @@
+PASS atlas 512×1664 / 164 RGBA frames / sole y=57 except airborne dash poses / 26 GIFs / 4 preview sheets
+Godot Engine v4.7.2.stable.arch_linux.ed1daf0bf (2026-08-17 01:18:38 UTC) - https://godotengine.org
+
+GODOT_PASS 26 clips / 164 textures / all states and directions

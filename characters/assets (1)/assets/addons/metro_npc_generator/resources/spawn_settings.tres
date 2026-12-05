@@ -1,0 +1,21 @@
+[gd_resource type="Resource" script_class="MetroSpawnSettings" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://addons/metro_npc_generator/core/spawn_settings.gd" id="1_8q8fm"]
+
+[resource]
+script = ExtResource("1_8q8fm")
+count = 100
+spawn_rect = Rect2(-2400, -1500, 4800, 3000)
+use_polygon = false
+spawn_polygon = PackedVector2Array()
+exclusion_rects = Array[Rect2]([])
+min_distance = 14.0
+max_attempts = 32
+avoid_obstacles = true
+obstacle_collision_mask = 1
+seed_value = 424242
+mode = 1
+max_active_npcs = 300
+max_rendered_npcs = 12000
+chunk_size = 512.0
+population_margin = 512.0

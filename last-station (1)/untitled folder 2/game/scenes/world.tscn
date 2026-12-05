@@ -1,0 +1,15 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://assets/metro_pavilion.glb" id="1_metro"]
+[ext_resource type="Script" path="res://scripts/world.gd" id="2_world"]
+[ext_resource type="Script" path="res://scripts/snow.gd" id="3_snow"]
+
+[node name="World" type="Node3D"]
+script = ExtResource("2_world")
+
+[node name="MetroPavilion" parent="." instance=ExtResource("1_metro")]
+
+[node name="Snow" type="GPUParticles3D" parent="."]
+script = ExtResource("3_snow")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]

@@ -1,0 +1,44 @@
+{
+  "slug": "qalqaman",
+  "source": "/home/margulanstein/Документы/gamejam/station/qalqaman_station/qalqaman_station.blend",
+  "glb": "/home/margulanstein/Документы/gamejam/projectmetrojan (1)/projectmetrojan/train3dasset/station_maps/qalqaman/qalqaman.glb",
+  "godot_spawn": [
+    0.0,
+    0.04999999701976776,
+    -0.0
+  ],
+  "bounds_blender_min": [
+    -70.32499694824219,
+    -12.065850257873535,
+    -1.6999999284744263
+  ],
+  "bounds_blender_max": [
+    70.32499694824219,
+    12.132743835449219,
+    7.579999923706055
+  ],
+  "platform_slabs": 1,
+  "edge_guards": 2,
+  "collision_meshes": 283,
+  "normalization": {
+    "rotation_y_deg": 90,
+    "translation": [
+      -9.049999999999999,
+      1.1,
+      -0.0
+    ],
+    "platform_edge_x": -1.45,
+    "floor_y": 1.1,
+    "cut_x": -5.45,
+    "spawn": [
+      -2.95,
+      1.1500000000000001,
+      -0.0
+    ],
+    "long_axis": "Z",
+    "platform_width": 15.2,
+    "platform_length": 123.5674,
+    "platform_source": "Platform_FloorBed",
+    "scale": 1.0
+  }
+}

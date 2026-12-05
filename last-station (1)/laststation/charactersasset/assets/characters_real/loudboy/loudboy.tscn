@@ -1,0 +1,11 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="SpriteFrames" path="res://assets/characters_real/loudboy/loudboy_frames.tres" id="1_frames"]
+
+[node name="Loudboy" type="Node2D"]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="."]
+offset = Vector2(0, -32)
+sprite_frames = ExtResource("1_frames")
+animation = &"idle_front"
+autoplay = "idle_front"

@@ -1,0 +1,147 @@
+[gd_scene load_steps=10 format=3]
+
+[ext_resource type="PackedScene" path="res://metro_station_raiymbek/pillar_bench_ring.glb" id="1_model"]
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_plinth_px"]
+size = Vector3(0.5, 0.39, 2.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_plinth_nx"]
+size = Vector3(0.5, 0.39, 2.6)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_plinth_pz"]
+size = Vector3(2.6, 0.39, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_plinth_nz"]
+size = Vector3(2.6, 0.39, 0.5)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_seat_px"]
+size = Vector3(0.5349999999999999, 0.06, 2.67)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_seat_nx"]
+size = Vector3(0.5349999999999999, 0.06, 2.67)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_seat_pz"]
+size = Vector3(2.67, 0.06, 0.5349999999999999)
+
+[sub_resource type="BoxShape3D" id="BoxShape3D_seat_nz"]
+size = Vector3(2.67, 0.06, 0.5349999999999999)
+
+[node name="PillarBenchRing" type="Node3D"]
+[node name="Visual" parent="." instance=ExtResource("1_model")]
+[node name="Collision" type="StaticBody3D" parent="."]
+[node name="Plinth_px" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.05, 0.195, 0.0)
+shape = SubResource("BoxShape3D_plinth_px")
+
+[node name="Plinth_nx" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.05, 0.195, 0.0)
+shape = SubResource("BoxShape3D_plinth_nx")
+
+[node name="Plinth_pz" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0, 0.195, 1.05)
+shape = SubResource("BoxShape3D_plinth_pz")
+
+[node name="Plinth_nz" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0, 0.195, -1.05)
+shape = SubResource("BoxShape3D_plinth_nz")
+
+[node name="Seat_px" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 1.0675, 0.42000000000000004, 0.0)
+shape = SubResource("BoxShape3D_seat_px")
+
+[node name="Seat_nx" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, -1.0675, 0.42000000000000004, 0.0)
+shape = SubResource("BoxShape3D_seat_nx")
+
+[node name="Seat_pz" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0, 0.42000000000000004, 1.0675)
+shape = SubResource("BoxShape3D_seat_pz")
+
+[node name="Seat_nz" type="CollisionShape3D" parent="Collision"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0.0, 0.42000000000000004, -1.0675)
+shape = SubResource("BoxShape3D_seat_nz")
+
+[node name="SitPoints" type="Node3D" parent="."]
+[node name="Sit_PX_01" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(1.36, 0.45, -0.6)
+rotation = Vector3(0, -1.5707963267948966, 0)
+metadata/outward = Vector3(1.0, 0.0, 0.0)
+metadata/sit_side = 0
+metadata/sit_back = false
+
+[node name="Sit_PX_02" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(1.36, 0.45, 0.0)
+rotation = Vector3(0, -1.5707963267948966, 0)
+metadata/outward = Vector3(1.0, 0.0, 0.0)
+metadata/sit_side = 0
+metadata/sit_back = false
+
+[node name="Sit_PX_03" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(1.36, 0.45, 0.6)
+rotation = Vector3(0, -1.5707963267948966, 0)
+metadata/outward = Vector3(1.0, 0.0, 0.0)
+metadata/sit_side = 0
+metadata/sit_back = false
+
+[node name="Sit_NX_01" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(-1.36, 0.45, -0.6)
+rotation = Vector3(0, 1.5707963267948966, 0)
+metadata/outward = Vector3(-1.0, 0.0, 0.0)
+metadata/sit_side = 0
+metadata/sit_back = true
+
+[node name="Sit_NX_02" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(-1.36, 0.45, 0.0)
+rotation = Vector3(0, 1.5707963267948966, 0)
+metadata/outward = Vector3(-1.0, 0.0, 0.0)
+metadata/sit_side = 0
+metadata/sit_back = true
+
+[node name="Sit_NX_03" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(-1.36, 0.45, 0.6)
+rotation = Vector3(0, 1.5707963267948966, 0)
+metadata/outward = Vector3(-1.0, 0.0, 0.0)
+metadata/sit_side = 0
+metadata/sit_back = true
+
+[node name="Sit_PZ_01" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(-0.6, 0.45, 1.36)
+rotation = Vector3(0, 3.141592653589793, 0)
+metadata/outward = Vector3(0.0, 0.0, 1.0)
+metadata/sit_side = -1
+metadata/sit_back = false
+
+[node name="Sit_PZ_02" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(0.0, 0.45, 1.36)
+rotation = Vector3(0, 3.141592653589793, 0)
+metadata/outward = Vector3(0.0, 0.0, 1.0)
+metadata/sit_side = -1
+metadata/sit_back = false
+
+[node name="Sit_PZ_03" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(0.6, 0.45, 1.36)
+rotation = Vector3(0, 3.141592653589793, 0)
+metadata/outward = Vector3(0.0, 0.0, 1.0)
+metadata/sit_side = -1
+metadata/sit_back = false
+
+[node name="Sit_NZ_01" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(-0.6, 0.45, -1.36)
+rotation = Vector3(0, 0.0, 0)
+metadata/outward = Vector3(0.0, 0.0, -1.0)
+metadata/sit_side = 1
+metadata/sit_back = false
+
+[node name="Sit_NZ_02" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(0.0, 0.45, -1.36)
+rotation = Vector3(0, 0.0, 0)
+metadata/outward = Vector3(0.0, 0.0, -1.0)
+metadata/sit_side = 1
+metadata/sit_back = false
+
+[node name="Sit_NZ_03" type="Marker3D" parent="SitPoints" groups=["station_sit"]]
+position = Vector3(0.6, 0.45, -1.36)
+rotation = Vector3(0, 0.0, 0)
+metadata/outward = Vector3(0.0, 0.0, -1.0)
+metadata/sit_side = 1
+metadata/sit_back = false

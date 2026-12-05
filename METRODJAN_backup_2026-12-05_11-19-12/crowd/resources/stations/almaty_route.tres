@@ -1,0 +1,68 @@
+[gd_resource type="Resource" script_class="RouteData" format=3 uid="uid://bir8ibp771cir"]
+
+[ext_resource type="Script" uid="uid://dqlglnpjii2t7" path="res://crowd/scripts/route_data.gd" id="1_8x2o2"]
+[ext_resource type="Script" uid="uid://b2nuhpw6gorv2" path="res://crowd/scripts/station_data.gd" id="2_4slx8"]
+
+[sub_resource type="Resource" id="Resource_0"]
+script = ExtResource("2_4slx8")
+station_id = &"raiymbek_batyr"
+display_name = "Райымбек батыра"
+
+[sub_resource type="Resource" id="Resource_1"]
+script = ExtResource("2_4slx8")
+station_id = &"zhibek_zholy"
+display_name = "Жибек жолы"
+
+[sub_resource type="Resource" id="Resource_2"]
+script = ExtResource("2_4slx8")
+station_id = &"almaly"
+display_name = "Алмалы"
+
+[sub_resource type="Resource" id="Resource_3"]
+script = ExtResource("2_4slx8")
+station_id = &"abay"
+display_name = "Абая"
+
+[sub_resource type="Resource" id="Resource_4"]
+script = ExtResource("2_4slx8")
+station_id = &"baiqonyr"
+display_name = "Байконыр"
+
+[sub_resource type="Resource" id="Resource_5"]
+script = ExtResource("2_4slx8")
+station_id = &"auezov"
+display_name = "Театр имени М. Ауэзова"
+
+[sub_resource type="Resource" id="Resource_6"]
+script = ExtResource("2_4slx8")
+station_id = &"alatau"
+display_name = "Алатау"
+
+[sub_resource type="Resource" id="Resource_7"]
+script = ExtResource("2_4slx8")
+station_id = &"sairan"
+display_name = "Сайран"
+
+[sub_resource type="Resource" id="Resource_8"]
+script = ExtResource("2_4slx8")
+station_id = &"moskva"
+display_name = "Москва"
+
+[sub_resource type="Resource" id="Resource_9"]
+script = ExtResource("2_4slx8")
+station_id = &"saryarqa"
+display_name = "Сарыарка"
+
+[sub_resource type="Resource" id="Resource_10"]
+script = ExtResource("2_4slx8")
+station_id = &"bauyrjan_momyshuly"
+display_name = "Бауыржан Момышулы"
+
+[sub_resource type="Resource" id="Resource_11"]
+script = ExtResource("2_4slx8")
+station_id = &"qalqaman"
+display_name = "Калкаман"
+
+[resource]
+script = ExtResource("1_8x2o2")
+stations = Array[ExtResource("2_4slx8")]([SubResource("Resource_0"), SubResource("Resource_1"), SubResource("Resource_2"), SubResource("Resource_3"), SubResource("Resource_4"), SubResource("Resource_5"), SubResource("Resource_6"), SubResource("Resource_7"), SubResource("Resource_8"), SubResource("Resource_9"), SubResource("Resource_10"), SubResource("Resource_11")])

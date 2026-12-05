@@ -1,0 +1,75 @@
+Godot Engine v4.7.2.stable.arch_linux.ed1daf0bf (2026-08-17 01:18:38 UTC) - https://godotengine.org
+
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Started Project initialization (5 steps)[39m[0m
+[   0% ] [90m[1mfirst_scan_filesystem[22m | Scanning file structure...[39m[0m
+[  16% ] [90m[1mfirst_scan_filesystem[22m | Loading global class names...[39m[0m
+[  33% ] [90m[1mfirst_scan_filesystem[22m | Verifying GDExtensions...[39m[0m
+[  50% ] [90m[1mfirst_scan_filesystem[22m | Creating autoload scripts...[39m[0m
+[  66% ] [90m[1mfirst_scan_filesystem[22m | Initializing plugins...[39m[0m
+[  83% ] [90m[1mfirst_scan_filesystem[22m | Starting file scan...[39m[0m
+[92m[ DONE ][39m [1mfirst_scan_filesystem[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (1 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Preparing files to reimport...[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing pre-reimport operations...[39m[0m
+[   0% ] [90m[1mreimport[22m | babushka_atlas.png[39m[0m
+[  50% ] [90m[1mreimport[22m | Finalizing Asset Import...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mreimport[22m | Started (Re)Importing Assets (1 steps)[39m[0m
+[   0% ] [90m[1mreimport[22m | Executing post-reimport operations...[39m[0m
+[92m[ DONE ][39m [1mreimport[22m
+[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Started Loading editor (5 steps)[39m[0m
+[   0% ] [90m[1mloading_editor_layout[22m | Loading editor layout...[39m[0m
+[  16% ] [90m[1mloading_editor_layout[22m | Loading docks...[39m[0m
+[92m[ DONE ][39m [1mloading_editor_layout[22m
+[0m
+ERROR: Condition "_sock == -1" is true. Returning: FAILED
+   at: _inet_open (drivers/unix/net_socket_unix.cpp:288)
+ERROR: Condition "err != OK" is true. Returning: ERR_CANT_CREATE
+   at: listen (core/io/tcp_server.cpp:56)
+ERROR: Condition "_sock == -1" is true. Returning: FAILED
+   at: _inet_open (drivers/unix/net_socket_unix.cpp:288)
+ERROR: Condition "err != OK" is true. Returning: ERR_CANT_CREATE
+   at: listen (core/io/tcp_server.cpp:56)
+
+Godot Engine v4.7.2.stable.arch_linux.ed1daf0bf (2026-08-17 01:18:38 UTC) - https://godotengine.org
+
+ANIMATION brace_front 4
+ANIMATION idle_back 6
+ANIMATION idle_fidget_front 8
+ANIMATION idle_front 6
+ANIMATION idle_left 6
+ANIMATION idle_right 6
+ANIMATION push_back 6
+ANIMATION push_front 6
+ANIMATION push_left 6
+ANIMATION push_right 6
+ANIMATION run_back 8
+ANIMATION run_front 8
+ANIMATION run_left 8
+ANIMATION run_right 8
+ANIMATION scared_front 4
+ANIMATION scold_front 6
+ANIMATION scold_left 6
+ANIMATION scold_right 6
+ANIMATION shoved_back 4
+ANIMATION shoved_front 4
+ANIMATION shoved_left 4
+ANIMATION shoved_right 4
+ANIMATION sit_back 6
+ANIMATION sit_enter_back 6
+ANIMATION sit_enter_front 6
+ANIMATION sit_exit_back 6
+ANIMATION sit_exit_front 6
+ANIMATION sit_front 6
+ANIMATION sit_left 6
+ANIMATION sit_right 6
+ANIMATION smug_front 6
+ANIMATION thank_front 6
+ANIMATION walk_back 8
+ANIMATION walk_front 8
+ANIMATION walk_left 8
+ANIMATION walk_right 8
+GODOT_SCENE_PASS animations=36 frames=222

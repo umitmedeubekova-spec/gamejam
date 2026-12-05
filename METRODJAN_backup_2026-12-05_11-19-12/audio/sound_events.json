@@ -1,0 +1,29 @@
+{
+  "events": [
+    {"id": "crowd_murmur_loop", "category": "ambient", "bus": "Ambient", "audio": "res://audio/ambience.ogg", "volume_db": -15.0, "loop": true},
+    {"id": "teen_speaker_music_loop", "category": "music", "bus": "Music", "audio": "res://audio/music.ogg", "volume_db": -20.0, "loop": true},
+    {"id": "crowd_shuffle", "category": "ambient", "bus": "Ambient", "audio": "res://audio/cloth.ogg", "volume_db": -18.0, "cooldown": 4.0},
+    {"id": "footstep", "category": "sfx", "bus": "SFX", "audio": "res://audio/step.ogg", "volume_db": -12.0, "cooldown": 0.25},
+    {"id": "old_woman_grumble", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 18.0, "priority": 2},
+    {"id": "old_woman_angry_line", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 15.0, "priority": 3},
+    {"id": "old_woman_sigh", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 12.0, "priority": 1},
+    {"id": "old_woman_thanks", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 30.0, "priority": 3},
+    {"id": "child_cry_soft", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 14.0, "priority": 1},
+    {"id": "child_cry_loud", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 20.0, "priority": 3},
+    {"id": "child_sniffle", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 10.0, "priority": 1},
+    {"id": "child_laugh", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 22.0, "priority": 1},
+    {"id": "child_silence_reaction", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 999.0, "priority": 4},
+    {"id": "teen_voice_line", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 9.0, "priority": 2},
+    {"id": "teen_laugh", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 16.0, "priority": 1},
+    {"id": "speaker_bass_hit", "category": "sfx", "bus": "SFX", "audio": "", "cooldown": 6.0, "priority": 1},
+    {"id": "crowd_apology", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 8.0, "priority": 2},
+    {"id": "crowd_reaction", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 3.0, "priority": 3},
+    {"id": "crowd_argument", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 14.0, "priority": 2},
+    {"id": "announcer_voice", "category": "announcement", "bus": "Announcements", "audio": "", "cooldown": 4.0, "priority": 3},
+    {"id": "algorithm_voice", "category": "dialogue", "bus": "DialogueVoices", "audio": "", "cooldown": 1.0, "priority": 4},
+    {"id": "algorithm_final", "category": "dialogue", "bus": "DialogueVoices", "audio": "", "cooldown": 1.0, "priority": 5},
+    {"id": "zhyndar_whisper", "category": "passenger_voice", "bus": "PassengerVoices", "audio": "", "cooldown": 12.0, "priority": 2},
+    {"id": "witness_voice", "category": "dialogue", "bus": "DialogueVoices", "audio": "", "cooldown": 1.0, "priority": 5},
+    {"id": "achievement", "category": "sfx", "bus": "SFX", "audio": "", "cooldown": 2.0, "priority": 2}
+  ]
+}

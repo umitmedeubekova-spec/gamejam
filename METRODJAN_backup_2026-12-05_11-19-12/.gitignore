@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+/android/
+
+# Blender backup files
+*.blend1
+
+# Local caches and superseded copies
+__pycache__/
+*.pyc
+/backup_2026-11-16_before_detail/
+/_frame_*.png.import
+/_walk_*.png.import
+/WhatsApp Image 2026-11-16 at 03.41.56.jpeg
+/WhatsApp Image 2026-11-16 at 03.41.56.jpeg.import

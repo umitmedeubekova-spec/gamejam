@@ -1,0 +1,9 @@
+.godot/
+__pycache__/
+*.pyc
+.agents/
+.aws/
+.codex/
+.freebuff/
+.venv/
+node_modules/

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CrowdType" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://crowd/scripts/crowd_type.gd" id="1_02irf"]
+
+[resource]
+script = ExtResource("1_02irf")
+id = &"crowd"
+display_name = "Толпа"
+generator_model_id = &"crowd"
+base_damage = 10.0
+aura_radius = 90.0
+aura_damage_per_second = 1.0
+skin_variants = 17
+upper_variants = 100
+lower_variants = 100

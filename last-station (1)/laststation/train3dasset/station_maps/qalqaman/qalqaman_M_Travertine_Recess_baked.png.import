@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://icdn3nm0q6yb"
+path.bptc="res://.godot/imported/qalqaman_M_Travertine_Recess_baked.png-9d78e95c46f0b263ab74650f1deb4b35.bptc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "a79a365e93ed6753fca8b71cd57ebbbc"
+}
+
+[deps]
+
+source_file="res://station_maps/qalqaman/qalqaman_M_Travertine_Recess_baked.png"
+dest_files=["res://.godot/imported/qalqaman_M_Travertine_Recess_baked.png-9d78e95c46f0b263ab74650f1deb4b35.bptc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=true
+compress/lossy_quality=0.7
+compress/uastc_level=0
+compress/rdo_quality_loss=0.0
+compress/hdr_compression=1
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=true
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

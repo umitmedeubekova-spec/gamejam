@@ -1,0 +1,408 @@
+{
+  "schema_version": 1,
+  "frame_size": [
+    64,
+    64
+  ],
+  "anchor": [
+    32,
+    58
+  ],
+  "atlas_size": [
+    512,
+    2304
+  ],
+  "columns": 8,
+  "animation_count": 36,
+  "total_frames": 222,
+  "palette_colors": 38,
+  "res_base": "res://assets/characters/babushka",
+  "recommended_hitbox_radius_px": 7,
+  "seat_height_px": 15,
+  "seat_height_world": 16,
+  "floor_anchor_note": "Node origin is atlas pixel (32,58); soles approximately y=57.",
+  "projection": {
+    "height": 0.94,
+    "forward": 0.34,
+    "lateral_depth_profile": 0.102
+  },
+  "gameplay": {
+    "aura_damage_per_second": 4,
+    "contact_push": true,
+    "courtesy_aura_duration_s": 10,
+    "dialogue": [
+      "Тұр, балам, орын бер!",
+      "Жол бер, жаным!"
+    ]
+  },
+  "animations": {
+    "idle_front": {
+      "row": 0,
+      "frames": 6,
+      "fps": 5,
+      "loop": true,
+      "priority": "P0"
+    },
+    "idle_back": {
+      "row": 1,
+      "frames": 6,
+      "fps": 5,
+      "loop": true,
+      "priority": "P0"
+    },
+    "idle_left": {
+      "row": 2,
+      "frames": 6,
+      "fps": 5,
+      "loop": true,
+      "priority": "P0"
+    },
+    "idle_right": {
+      "row": 3,
+      "frames": 6,
+      "fps": 5,
+      "loop": true,
+      "priority": "P0"
+    },
+    "walk_front": {
+      "row": 4,
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "priority": "P0",
+      "footstep_frames": [
+        0,
+        4
+      ],
+      "stride_world_px": 6,
+      "world_px_per_cycle": 12,
+      "px_per_cycle": 4.08,
+      "recommended_speed_px_s": 4.08,
+      "projection_forward": 0.34,
+      "flight_frames": []
+    },
+    "walk_back": {
+      "row": 5,
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "priority": "P0",
+      "footstep_frames": [
+        0,
+        4
+      ],
+      "stride_world_px": 6,
+      "world_px_per_cycle": 12,
+      "px_per_cycle": 4.08,
+      "recommended_speed_px_s": 4.08,
+      "projection_forward": 0.34,
+      "flight_frames": []
+    },
+    "walk_left": {
+      "row": 6,
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "priority": "P0",
+      "footstep_frames": [
+        0,
+        4
+      ],
+      "stride_world_px": 6,
+      "world_px_per_cycle": 12,
+      "px_per_cycle": 12.0,
+      "recommended_speed_px_s": 12.0,
+      "projection_forward": 1.0,
+      "flight_frames": []
+    },
+    "walk_right": {
+      "row": 7,
+      "frames": 8,
+      "fps": 8,
+      "loop": true,
+      "priority": "P0",
+      "footstep_frames": [
+        0,
+        4
+      ],
+      "stride_world_px": 6,
+      "world_px_per_cycle": 12,
+      "px_per_cycle": 12.0,
+      "recommended_speed_px_s": 12.0,
+      "projection_forward": 1.0,
+      "flight_frames": []
+    },
+    "run_front": {
+      "row": 8,
+      "frames": 8,
+      "fps": 12,
+      "loop": true,
+      "priority": "P0",
+      "footstep_frames": [
+        0,
+        4
+      ],
+      "stride_world_px": 9,
+      "world_px_per_cycle": 18,
+      "px_per_cycle": 6.12,
+      "recommended_speed_px_s": 9.18,
+      "projection_forward": 0.34,
+      "flight_frames": [
+        3,
+        7
+      ]
+    },
+    "run_back": {
+      "row": 9,
+      "frames": 8,
+      "fps": 12,
+      "loop": true,
+      "priority": "P0",
+      "footstep_frames": [
+        0,
+        4
+      ],
+      "stride_world_px": 9,
+      "world_px_per_cycle": 18,
+      "px_per_cycle": 6.12,
+      "recommended_speed_px_s": 9.18,
+      "projection_forward": 0.34,
+      "flight_frames": [
+        3,
+        7
+      ]
+    },
+    "run_left": {
+      "row": 10,
+      "frames": 8,
+      "fps": 12,
+      "loop": true,
+      "priority": "P0",
+      "footstep_frames": [
+        0,
+        4
+      ],
+      "stride_world_px": 9,
+      "world_px_per_cycle": 18,
+      "px_per_cycle": 18.0,
+      "recommended_speed_px_s": 27.0,
+      "projection_forward": 1.0,
+      "flight_frames": [
+        3,
+        7
+      ]
+    },
+    "run_right": {
+      "row": 11,
+      "frames": 8,
+      "fps": 12,
+      "loop": true,
+      "priority": "P0",
+      "footstep_frames": [
+        0,
+        4
+      ],
+      "stride_world_px": 9,
+      "world_px_per_cycle": 18,
+      "px_per_cycle": 18.0,
+      "recommended_speed_px_s": 27.0,
+      "projection_forward": 1.0,
+      "flight_frames": [
+        3,
+        7
+      ]
+    },
+    "sit_front": {
+      "row": 12,
+      "frames": 6,
+      "fps": 4,
+      "loop": true,
+      "priority": "P0",
+      "seat_height_px": 15,
+      "seat_surface_offset_from_anchor_px": [
+        0,
+        -18
+      ]
+    },
+    "sit_back": {
+      "row": 13,
+      "frames": 6,
+      "fps": 4,
+      "loop": true,
+      "priority": "P0",
+      "seat_height_px": 15,
+      "seat_surface_offset_from_anchor_px": [
+        0,
+        -12
+      ]
+    },
+    "push_front": {
+      "row": 14,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "priority": "P0",
+      "impact_frame": 2
+    },
+    "push_back": {
+      "row": 15,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "priority": "P0",
+      "impact_frame": 2
+    },
+    "push_left": {
+      "row": 16,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "priority": "P0",
+      "impact_frame": 2
+    },
+    "push_right": {
+      "row": 17,
+      "frames": 6,
+      "fps": 12,
+      "loop": false,
+      "priority": "P0",
+      "impact_frame": 2
+    },
+    "sit_enter_front": {
+      "row": 18,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "priority": "P1"
+    },
+    "sit_enter_back": {
+      "row": 19,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "priority": "P1"
+    },
+    "sit_exit_front": {
+      "row": 20,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "priority": "P1"
+    },
+    "sit_exit_back": {
+      "row": 21,
+      "frames": 6,
+      "fps": 10,
+      "loop": false,
+      "priority": "P1"
+    },
+    "thank_front": {
+      "row": 22,
+      "frames": 6,
+      "fps": 8,
+      "loop": false,
+      "priority": "P1"
+    },
+    "scold_front": {
+      "row": 23,
+      "frames": 6,
+      "fps": 8,
+      "loop": true,
+      "priority": "P1"
+    },
+    "scold_left": {
+      "row": 24,
+      "frames": 6,
+      "fps": 8,
+      "loop": true,
+      "priority": "P1"
+    },
+    "scold_right": {
+      "row": 25,
+      "frames": 6,
+      "fps": 8,
+      "loop": true,
+      "priority": "P1"
+    },
+    "shoved_front": {
+      "row": 26,
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "priority": "P1"
+    },
+    "shoved_back": {
+      "row": 27,
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "priority": "P1"
+    },
+    "shoved_left": {
+      "row": 28,
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "priority": "P1"
+    },
+    "shoved_right": {
+      "row": 29,
+      "frames": 4,
+      "fps": 10,
+      "loop": false,
+      "priority": "P1"
+    },
+    "brace_front": {
+      "row": 30,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "priority": "P2"
+    },
+    "scared_front": {
+      "row": 31,
+      "frames": 4,
+      "fps": 6,
+      "loop": true,
+      "priority": "P2"
+    },
+    "smug_front": {
+      "row": 32,
+      "frames": 6,
+      "fps": 6,
+      "loop": true,
+      "priority": "P2"
+    },
+    "idle_fidget_front": {
+      "row": 33,
+      "frames": 8,
+      "fps": 6,
+      "loop": true,
+      "priority": "P2"
+    },
+    "sit_left": {
+      "row": 34,
+      "frames": 6,
+      "fps": 4,
+      "loop": true,
+      "priority": "P2",
+      "seat_height_px": 15,
+      "seat_surface_offset_from_anchor_px": [
+        8,
+        -15
+      ]
+    },
+    "sit_right": {
+      "row": 35,
+      "frames": 6,
+      "fps": 4,
+      "loop": true,
+      "priority": "P2",
+      "seat_height_px": 15,
+      "seat_surface_offset_from_anchor_px": [
+        -8,
+        -15
+      ]
+    }
+  }
+}

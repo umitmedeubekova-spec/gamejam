@@ -1,0 +1,44 @@
+{
+  "slug": "zhibek",
+  "source": "/home/margulanstein/Документы/gamejam/station/zhibek_station/zhibek_station.blend",
+  "glb": "/home/margulanstein/Документы/gamejam/projectmetrojan (1)/projectmetrojan/train3dasset/station_maps/zhibek/zhibek.glb",
+  "godot_spawn": [
+    -0.9428570866584778,
+    0.05000000074505806,
+    -0.0
+  ],
+  "bounds_blender_min": [
+    -15.800000190734863,
+    -70.12763214111328,
+    -1.6799999475479126
+  ],
+  "bounds_blender_max": [
+    15.800000190734863,
+    70.12763214111328,
+    7.300000190734863
+  ],
+  "platform_slabs": 1,
+  "edge_guards": 2,
+  "collision_meshes": 589,
+  "normalization": {
+    "rotation_y_deg": 0,
+    "translation": [
+      -11.35,
+      1.1,
+      -0.0
+    ],
+    "platform_edge_x": -1.45,
+    "floor_y": 1.1,
+    "cut_x": -5.45,
+    "spawn": [
+      -2.95,
+      1.1500000000000001,
+      -0.0
+    ],
+    "long_axis": "Z",
+    "platform_width": 19.8,
+    "platform_length": 104.0,
+    "platform_source": "Platform_Slab",
+    "scale": 1.0
+  }
+}

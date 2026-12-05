@@ -1,0 +1,107 @@
+[gd_resource type="Resource" script_class="CrowdProfile" format=3 uid="uid://ca0gis5c3wbrn"]
+
+[ext_resource type="Script" uid="uid://bhg7s6fnhllmi" path="res://crowd/scripts/crowd_level_weights.gd" id="1_x7nka"]
+[ext_resource type="Script" uid="uid://wd4vdbpn8x6c" path="res://crowd/scripts/crowd_profile.gd" id="2_uhfx2"]
+[ext_resource type="Script" uid="uid://bdiakklx77gtr" path="res://crowd/scripts/crowd_type.gd" id="3_1u6ww"]
+
+[sub_resource type="Resource" id="Resource_lfegt"]
+script = ExtResource("1_x7nka")
+weights = {
+"babushka": 30.0,
+"crowd": 70.0
+}
+
+[sub_resource type="Resource" id="Resource_07434"]
+script = ExtResource("1_x7nka")
+level = 1
+weights = {
+"babushka": 20.0,
+"crowd": 60.0,
+"schoolboy": 20.0
+}
+
+[sub_resource type="Resource" id="Resource_6gxvw"]
+script = ExtResource("1_x7nka")
+level = 2
+weights = {
+"babushka": 15.0,
+"baby": 15.0,
+"crowd": 50.0,
+"schoolboy": 20.0
+}
+
+[sub_resource type="Resource" id="Resource_8v5xp"]
+script = ExtResource("1_x7nka")
+level = 3
+weights = {
+"babushka": 15.0,
+"baby": 15.0,
+"couple": 10.0,
+"crowd": 45.0,
+"schoolboy": 15.0
+}
+
+[sub_resource type="Resource" id="Resource_6w504"]
+script = ExtResource("3_1u6ww")
+skin_variants = 17
+upper_variants = 100
+lower_variants = 100
+
+[sub_resource type="Resource" id="Resource_u3j4l"]
+script = ExtResource("3_1u6ww")
+id = &"babushka"
+display_name = "Бабушка"
+generator_model_id = &"babushka"
+base_damage = 14.0
+aura_radius = 72.0
+aura_damage_per_second = 1.2
+
+[sub_resource type="Resource" id="Resource_eshkk"]
+script = ExtResource("3_1u6ww")
+id = &"schoolboy"
+display_name = "Школьник с колонкой"
+generator_model_id = &"schoolboy"
+base_damage = 8.0
+aura_radius = 120.0
+
+[sub_resource type="Resource" id="Resource_tes08"]
+script = ExtResource("3_1u6ww")
+id = &"baby"
+display_name = "Плачущий малыш"
+generator_model_id = &"baby"
+base_damage = 5.0
+aura_radius = 100.0
+aura_damage_per_second = 0.8
+
+[sub_resource type="Resource" id="Resource_q71rp"]
+script = ExtResource("3_1u6ww")
+id = &"couple"
+display_name = "Влюблённые"
+generator_model_id = &"couple"
+base_damage = 12.0
+aura_radius = 65.0
+aura_damage_per_second = 1.2
+
+[resource]
+script = ExtResource("2_uhfx2")
+mode = 1
+types = Array[ExtResource("3_1u6ww")]([SubResource("Resource_6w504"), SubResource("Resource_u3j4l"), SubResource("Resource_eshkk"), SubResource("Resource_tes08"), SubResource("Resource_q71rp")])
+level_weights = Array[ExtResource("1_x7nka")]([SubResource("Resource_lfegt"), SubResource("Resource_07434"), SubResource("Resource_6gxvw"), SubResource("Resource_8v5xp")])
+type_caps = {
+"babushka": 12,
+"baby": 10,
+"couple": 8,
+"schoolboy": 12
+}
+loud_types = PackedStringArray("schoolboy", "baby")
+max_npcs = 96
+start_count_min = 5
+start_count_max = 8
+population_targets = null
+exits_min = 1
+exits_max = 2
+damage_growth_per_level = 0.05
+crowd_traits = PackedStringArray("студент с рефератом", "тётя с пакетами", "курьер", "таксист в отгуле", "дядя-философ", "программист")
+survival_start_min = 10
+survival_start_max = 14
+survival_wave_targets = PackedInt32Array(16, 30, 46, 64, 88)

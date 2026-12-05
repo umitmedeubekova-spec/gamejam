@@ -1,0 +1,20 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+path="res://.godot/imported/crowd_spritesheet.png-1eda18727acf8d18c37d8ec73180a9be.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://assets/characters/crowd/crowd_spritesheet.png"
+dest_files=["res://.godot/imported/crowd_spritesheet.png-1eda18727acf8d18c37d8ec73180a9be.ctex"]
+
+[params]
+
+compress/mode=0
+mipmaps/generate=false
+process/fix_alpha_border=false
+process/premult_alpha=false

@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CrowdType" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://crowd/scripts/crowd_type.gd" id="1_o847i"]
+
+[resource]
+script = ExtResource("1_o847i")
+id = &"baby"
+display_name = "Плачущий малыш"
+generator_model_id = &"baby"
+base_damage = 5.0
+aura_radius = 100.0
+aura_damage_per_second = 0.8
+skin_variants = 10
+upper_variants = 20
+lower_variants = 20

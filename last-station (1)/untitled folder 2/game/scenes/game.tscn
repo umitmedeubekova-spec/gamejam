@@ -1,0 +1,36 @@
+[gd_scene load_steps=5 format=3]
+
+[ext_resource type="PackedScene" path="res://scenes/world.tscn" id="1_world"]
+[ext_resource type="Script" path="res://scripts/game.gd" id="2_game"]
+[ext_resource type="Script" path="res://scripts/player.gd" id="3_player"]
+
+[sub_resource type="CapsuleShape3D" id="CapsuleShape3D_player"]
+radius = 0.35
+height = 1.8
+
+[node name="Game" type="Node3D"]
+script = ExtResource("2_game")
+
+[node name="World" parent="." instance=ExtResource("1_world")]
+
+[node name="Player" type="CharacterBody3D" parent="."]
+script = ExtResource("3_player")
+
+[node name="Collision" type="CollisionShape3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.9, 0)
+shape = SubResource("CapsuleShape3D_player")
+
+[node name="Head" type="Node3D" parent="Player"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.62, 0)
+
+[node name="Camera3D" type="Camera3D" parent="Player/Head"]
+fov = 72.0
+near = 0.05
+
+[node name="Flashlight" type="SpotLight3D" parent="Player/Head/Camera3D"]
+light_color = Color(1, 0.95, 0.84, 1)
+light_energy = 4.0
+shadow_enabled = true
+spot_range = 16.0
+spot_angle = 28.0
+spot_angle_attenuation = 1.2

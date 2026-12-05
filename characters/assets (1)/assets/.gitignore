@@ -1,0 +1,7 @@
+# Godot 4 import cache and transient editor state
+.godot/
+
+# Local exports
+build/
+export/
+*.tmp

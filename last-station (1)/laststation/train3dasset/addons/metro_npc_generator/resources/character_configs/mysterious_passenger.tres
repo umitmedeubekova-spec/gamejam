@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MetroCharacterConfig" load_steps=2 format=3]
+[ext_resource type="Script" path="res://addons/metro_npc_generator/core/character_config.gd" id="1"]
+[resource]
+script = ExtResource("1")
+model_id = &"mysterious_passenger"
+display_name = "Таинственный пассажир"
+scene_path = "res://assets/characters/mysterious_passenger/mysterious_passenger.tscn"
+frames_path = "res://assets/characters/mysterious_passenger/mysterious_passenger_frames.tres"
+mask_path = "res://addons/metro_npc_generator/masks/mysterious_passenger_mask.png"
+upper_base = Color(0.3411764705882353, 0.25098039215686274, 0.2901960784313726, 1)
+lower_base = Color(0.25098039215686274, 0.35294117647058826, 0.3803921568627451, 1)

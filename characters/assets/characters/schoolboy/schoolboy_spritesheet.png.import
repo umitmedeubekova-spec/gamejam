@@ -1,0 +1,20 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+path="res://.godot/imported/schoolboy_spritesheet.png-41125db7fe382b4a7d2c56ab4e04dd41.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://assets/characters/schoolboy/schoolboy_spritesheet.png"
+dest_files=["res://.godot/imported/schoolboy_spritesheet.png-41125db7fe382b4a7d2c56ab4e04dd41.ctex"]
+
+[params]
+
+compress/mode=0
+mipmaps/generate=false
+process/fix_alpha_border=false
+process/premult_alpha=false

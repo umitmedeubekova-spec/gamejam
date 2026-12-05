@@ -1,0 +1,15 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="SpriteFrames" path="res://assets/characters/notebook_passenger/notebook_passenger_frames.tres" id="1_frames"]
+[ext_resource type="Script" path="res://assets/characters/notebook_passenger/notebook_passenger_anim.gd" id="2_anim"]
+
+[node name="NotebookPassengerArt" type="AnimatedSprite2D"]
+texture_filter = 1
+sprite_frames = ExtResource("1_frames")
+animation = &"write_front"
+autoplay = "write_front"
+centered = true
+offset = Vector2(0, -26)
+script = ExtResource("2_anim")
+
+[connection signal="animation_finished" from="." to="." method="_on_animation_finished"]

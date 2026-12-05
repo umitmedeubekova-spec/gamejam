@@ -1,0 +1,6 @@
+PASS PNG 512×896 RGBA, 74 connected 64×64 frames, transparent margins and padding, soles at y=57
+PASS 4 preview sheets and 14 GIFs: all 74 frames match the atlas, correct timing and loops
+NOTE Optional editor debugger sockets are unavailable in this sandbox.
+Godot Engine v4.7.2.stable.arch_linux.ed1daf0bf (2026-08-17 01:18:38 UTC) - https://godotengine.org
+
+GODOT_PASS 14 animations, 74 textures, directional moves, sit, cry, push, calm down

@@ -1,0 +1,42 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="Script" path="res://demo/showcase.gd" id="1_showcase"]
+[ext_resource type="Script" path="res://demo/demo_camera.gd" id="2_camera"]
+[ext_resource type="Script" path="res://addons/metro_npc_generator/core/npc_manager.gd" id="3_manager"]
+
+[node name="Showcase" type="Node2D"]
+script = ExtResource("1_showcase")
+
+[node name="Camera2D" type="Camera2D" parent="."]
+zoom = Vector2(0.2, 0.2)
+script = ExtResource("2_camera")
+
+[node name="NpcManager" type="Node2D" parent="."]
+script = ExtResource("3_manager")
+
+[node name="HUD" type="CanvasLayer" parent="."]
+layer = 10
+
+[node name="Info" type="Label" parent="HUD"]
+mouse_filter = 2
+offset_left = 20.0
+offset_top = 18.0
+offset_right = 660.0
+offset_bottom = 160.0
+theme_override_colors/font_color = Color(0.88, 0.93, 0.99, 1)
+theme_override_colors/font_outline_color = Color(0.03, 0.04, 0.06, 1)
+theme_override_constants/outline_size = 5
+theme_override_font_sizes/font_size = 17
+
+[node name="Hint" type="Label" parent="HUD"]
+mouse_filter = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 20.0
+offset_top = -72.0
+offset_right = 900.0
+offset_bottom = -18.0
+theme_override_colors/font_color = Color(0.62, 0.70, 0.80, 1)
+theme_override_colors/font_outline_color = Color(0.03, 0.04, 0.06, 1)
+theme_override_constants/outline_size = 4
+theme_override_font_sizes/font_size = 14

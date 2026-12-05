@@ -1,0 +1,74 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://station_maps/baiqonyr/baiqonyr.glb" id="1_map"]
+[ext_resource type="Script" path="res://station_tools/station_map.gd" id="2_map"]
+
+[sub_resource type="Environment" id="Environment_station"]
+background_mode = 1
+background_color = Color(0.006, 0.008, 0.012, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.52, 0.48, 1)
+ambient_light_energy = 0.52
+tonemap_mode = 3
+glow_enabled = true
+glow_intensity = 0.35
+fog_enabled = true
+fog_light_color = Color(0.18, 0.20, 0.24, 1)
+fog_density = 0.004
+
+[node name="StationMap" type="Node3D"]
+script = ExtResource("2_map")
+slug = "baiqonyr"
+display_name = "Байконыр"
+route_index = 4
+platform_edge_x = -1.450
+floor_y = 1.100
+cut_x = -5.450
+camera_near_fade_distance = 3.200
+platform_width = 15.200
+platform_length = 118.200
+normalized_for_train = true
+player_spawn = NodePath("PlayerSpawn")
+
+[node name="Map" parent="." instance=ExtResource("1_map")]
+position = Vector3(-9.050000, 1.100000, 58.900000)
+rotation_degrees = Vector3(0, 0.0, 0)
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+position = Vector3(-2.950000, 1.150000, -0.000002)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_station")
+
+[node name="Fill" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-55, -25, 0)
+light_energy = 0.35
+shadow_enabled = false
+
+[node name="Lamp1" type="OmniLight3D" parent="."]
+position = Vector3(-5.450000, 5.300000, -46.098000)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 1.15
+omni_range = 34.0
+shadow_enabled = false
+
+[node name="Lamp2" type="OmniLight3D" parent="."]
+position = Vector3(-5.450000, 5.300000, -15.366000)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 1.15
+omni_range = 34.0
+shadow_enabled = false
+
+[node name="Lamp3" type="OmniLight3D" parent="."]
+position = Vector3(-5.450000, 5.300000, 15.366000)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 1.15
+omni_range = 34.0
+shadow_enabled = false
+
+[node name="Lamp4" type="OmniLight3D" parent="."]
+position = Vector3(-5.450000, 5.300000, 46.098000)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 1.15
+omni_range = 34.0
+shadow_enabled = false

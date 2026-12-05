@@ -1,0 +1,15 @@
+Станция САРЫАРҚА, рендеры.
+Сэмплов: 180, разрешение 1920 x 1080
+
+view_01_cam01_hall_to_mural.png: 39.5 с
+view_02_cam02_hall_wide.png: 39.0 с
+view_03_cam03_track_wall.png: 28.1 с
+view_04_cam04_mural_close.png: 40.1 с
+view_05_cam05_panel_close.png: 37.9 с
+view_06_plan.png: 10.3 с
+view_07_section.png: 14.9 с
+view_08_cam08_hall_axis.png: 38.5 с
+view_09_cam09_track_tunnel.png: 17.1 с
+view_10_cam10_arch_through.png: 39.2 с
+
+Всего: 304.6 с

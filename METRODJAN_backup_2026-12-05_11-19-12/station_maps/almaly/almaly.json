@@ -1,0 +1,44 @@
+{
+  "slug": "almaly",
+  "source": "/home/Margulan-Stein/Videos/gamejam1/station/almaly_station/almaly_station.blend",
+  "glb": "/home/Margulan-Stein/Videos/gamejam1/projectmetrojan (1)/projectmetrojan/train3dasset/station_maps/almaly/almaly.glb",
+  "godot_spawn": [
+    0.0,
+    0.05000000074505806,
+    0.9428570866584778
+  ],
+  "bounds_blender_min": [
+    -70.80000305175781,
+    -17.149999618530273,
+    -2.1500000953674316
+  ],
+  "bounds_blender_max": [
+    79.1500015258789,
+    17.149999618530273,
+    7.349999904632568
+  ],
+  "platform_slabs": 1,
+  "edge_guards": 2,
+  "collision_meshes": 158,
+  "normalization": {
+    "rotation_y_deg": 90,
+    "translation": [
+      -11.35,
+      1.1,
+      -0.0
+    ],
+    "platform_edge_x": -1.45,
+    "floor_y": 1.1,
+    "cut_x": -5.45,
+    "spawn": [
+      -2.95,
+      1.1500000000000001,
+      -0.0
+    ],
+    "long_axis": "Z",
+    "platform_width": 19.8,
+    "platform_length": 104.0,
+    "platform_source": "floor_platform",
+    "scale": 1.0
+  }
+}

@@ -1,0 +1,42 @@
+GIMP Palette
+Name: Aje / Metrojan
+Columns: 8
+# Original palette, 38 colours
+ 57  43  60	ink
+ 89  64  74	edge
+119  84  72	lit_edge
+147 103  89	skin_dark
+176 124  98	skin_shadow
+206 156 117	skin
+233 186 136	skin_light
+244 210 160	skin_hi
+198 128 112	blush
+ 56  46  54	eye
+133  83  72	mouth
+ 84  46  72	scarf_dark
+116  55  71	scarf_shadow
+147  63  75	scarf
+179  90  88	scarf_light
+203 118 105	scarf_hi
+239 207 157	cream
+145 138 137	hair_shadow
+190 182 166	hair
+225 218 194	hair_light
+118  96  71	knit_dark
+150 115  62	knit_shadow
+182 139  66	knit
+212 170  83	knit_light
+231 196 116	knit_hi
+230 193 138	button
+ 78  59  71	blouse
+113  80  86	blouse_light
+ 67  52  63	skirt_dark
+ 87  64  74	skirt_shadow
+112  80  68	skirt
+136  99  78	skirt_light
+166 140 120	tights_shadow
+197 172 135	tights
+221 197 158	tights_light
+ 73  54  59	leather_dark
+121  80  62	leather
+161 118  76	leather_light

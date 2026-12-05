@@ -1,0 +1,44 @@
+{
+  "slug": "alatau",
+  "source": "/home/margulanstein/Документы/gamejam/station/alatau_station/alatau_station.blend",
+  "glb": "/home/margulanstein/Документы/gamejam/projectmetrojan (1)/projectmetrojan/train3dasset/station_maps/alatau/alatau.glb",
+  "godot_spawn": [
+    -6.150000095367432,
+    1.1499998569488525,
+    -0.0
+  ],
+  "bounds_blender_min": [
+    -10.409756660461426,
+    -340.1239013671875,
+    -6.388434410095215
+  ],
+  "bounds_blender_max": [
+    10.25394058227539,
+    340.1239013671875,
+    14.365922927856445
+  ],
+  "platform_slabs": 2,
+  "edge_guards": 4,
+  "collision_meshes": 192,
+  "normalization": {
+    "rotation_y_deg": 0,
+    "translation": [
+      2.0,
+      0.0,
+      -0.0
+    ],
+    "platform_edge_x": -1.45,
+    "floor_y": 1.1,
+    "cut_x": -4.15,
+    "spawn": [
+      -2.95,
+      1.1500000000000001,
+      -0.0
+    ],
+    "long_axis": "Z",
+    "platform_width": 5.3999999999999995,
+    "platform_length": 104.0,
+    "platform_source": "Platform_Left",
+    "scale": 1.0
+  }
+}

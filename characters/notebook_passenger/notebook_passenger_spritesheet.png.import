@@ -1,0 +1,20 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+path="res://.godot/imported/notebook_passenger_spritesheet.png-9c001370c1511f9218ab52d177cf61b3.ctex"
+metadata={
+"vram_texture": false
+}
+
+[deps]
+
+source_file="res://assets/characters/notebook_passenger/notebook_passenger_spritesheet.png"
+dest_files=["res://.godot/imported/notebook_passenger_spritesheet.png-9c001370c1511f9218ab52d177cf61b3.ctex"]
+
+[params]
+
+compress/mode=0
+mipmaps/generate=false
+process/fix_alpha_border=false
+process/premult_alpha=false

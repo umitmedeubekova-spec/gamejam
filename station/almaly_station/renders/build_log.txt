@@ -1,0 +1,49 @@
+/home/kur0chka/Проекты/проекты/блендер/metrojan_station/almaly_station/build_station.py:639: DeprecationWarning: 'Material.use_nodes' is expected to be removed in Blender 6.0
+  mat.use_nodes = True
+/home/kur0chka/Проекты/проекты/блендер/metrojan_station/almaly_station/build_station.py:1845: DeprecationWarning: 'World.use_nodes' is expected to be removed in Blender 6.0
+  world.use_nodes = True
+00:08.069  cycles           | WARNING HIPEW initialization failed: Error opening HIP dynamic library
+00:48.454  render           | Saved: '/home/kur0chka/Проекты/проекты/блендер/metrojan_station/almaly_station/renders/cam_01.png'
+01:28.367  render           | Saved: '/home/kur0chka/Проекты/проекты/блендер/metrojan_station/almaly_station/renders/cam_02.png'
+02:06.938  render           | Saved: '/home/kur0chka/Проекты/проекты/блендер/metrojan_station/almaly_station/renders/cam_03.png'
+02:46.862  render           | Saved: '/home/kur0chka/Проекты/проекты/блендер/metrojan_station/almaly_station/renders/cam_04.png'
+03:31.732  render           | Saved: '/home/kur0chka/Проекты/проекты/блендер/metrojan_station/almaly_station/renders/cam_05.png'
+03:41.745  render           | Saved: '/home/kur0chka/Проекты/проекты/блендер/metrojan_station/almaly_station/renders/cam_06.png'
+Генерация текстур
+Текстуры готовы
+
+СТАНЦИЯ АЛМАЛЫ, АЛМАТЫ. Проверка модели.
+Дата: 26.11.2026
+
+ПРОВЕРКА ГАБАРИТОВ
+Длина платформы: 104.000 м (норматив 104.000)
+Ширина платформы: 19.800 м (норматив 19.800)
+Ширина зала в свету: 8.400 м
+Расстояние между осями путей: 25.000 м (норматив 25.000)
+Ширина колеи: 1.520 м (норматив 1.520)
+Проходы: 14 (норматив 14)
+Люстры: 7 (норматив 7)
+Вершина свода зала: 7.000 м
+Объектов: 271
+Полигонов: 35290
+Вершин: 41124
+ИТОГ: все проверки пройдены
+
+Время сборки: 7.8 с
+Info: Saved as "almaly_station.blend"
+Сцена сохранена: /home/kur0chka/Проекты/проекты/блендер/metrojan_station/almaly_station/almaly_station.blend
+Рендер: cam_01
+  готово за 40.4 с
+Рендер: cam_02
+  готово за 39.9 с
+Рендер: cam_03
+  готово за 38.6 с
+Рендер: cam_04
+  готово за 39.9 с
+Рендер: cam_05
+  готово за 44.9 с
+Рендер: cam_06
+  готово за 10.0 с
+Blender 5.3.0 (hash 02f0899d78e3 built 2026-11-10 01:31:18)
+
+Blender quit

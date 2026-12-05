@@ -1,0 +1,44 @@
+{
+  "slug": "saryarqa",
+  "source": "/home/margulanstein/Документы/gamejam/station/saryarqa_station/saryarqa_station.blend",
+  "glb": "/home/margulanstein/Документы/gamejam/projectmetrojan (1)/projectmetrojan/train3dasset/station_maps/saryarqa/saryarqa.glb",
+  "godot_spawn": [
+    0.0,
+    0.05000000074505806,
+    -0.0
+  ],
+  "bounds_blender_min": [
+    -71.3499984741211,
+    -34.11600112915039,
+    -2.5
+  ],
+  "bounds_blender_max": [
+    71.3499984741211,
+    17.75,
+    19.856407165527344
+  ],
+  "platform_slabs": 1,
+  "edge_guards": 2,
+  "collision_meshes": 297,
+  "normalization": {
+    "rotation_y_deg": 90,
+    "translation": [
+      -11.35,
+      1.1,
+      0.0
+    ],
+    "platform_edge_x": -1.45,
+    "floor_y": 1.1,
+    "cut_x": -5.45,
+    "spawn": [
+      -2.55,
+      1.15,
+      0.0
+    ],
+    "long_axis": "Z",
+    "platform_width": 19.8,
+    "platform_length": 76.0,
+    "platform_source": "floor_central_slab + floor_side_strip_left/right",
+    "scale": 1.0
+  }
+}

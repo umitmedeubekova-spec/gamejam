@@ -1,0 +1,44 @@
+{
+  "slug": "baiqonyr",
+  "source": "/home/Margulan-Stein/Videos/gamejam1/station/baiqonyr_station/baiqonyr_station.blend",
+  "glb": "/home/Margulan-Stein/Videos/gamejam1/projectmetrojan (1)/projectmetrojan/train3dasset/station_maps/baiqonyr/baiqonyr.glb",
+  "godot_spawn": [
+    -6.514285564422607,
+    0.05000000074505806,
+    -58.900001525878906
+  ],
+  "bounds_blender_min": [
+    -14.29995059967041,
+    -21.0,
+    -20.815752029418945
+  ],
+  "bounds_blender_max": [
+    14.29995059967041,
+    228.73272705078125,
+    57.232452392578125
+  ],
+  "platform_slabs": 1,
+  "edge_guards": 2,
+  "collision_meshes": 87,
+  "normalization": {
+    "rotation_y_deg": 0,
+    "translation": [
+      -9.049999999999999,
+      1.1,
+      58.9
+    ],
+    "platform_edge_x": -1.45,
+    "floor_y": 1.1,
+    "cut_x": -5.45,
+    "spawn": [
+      -2.95,
+      1.1500000000000001,
+      -1.5258789076710855e-06
+    ],
+    "long_axis": "Z",
+    "platform_width": 15.2,
+    "platform_length": 118.2,
+    "platform_source": "Floor_Platform",
+    "scale": 1.0
+  }
+}

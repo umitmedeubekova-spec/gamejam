@@ -1,0 +1,28 @@
+PASS 64x64 RGBA / binary alpha / shared 38-colour palette
+PASS Transparent border >= 1 pixel / no empty frames
+PASS No isolated opaque single-pixel components
+PASS Standing / locomotion soles on baseline 57 +/- 1
+PASS Loop seams differ from frame 0 and stay within internal transition range
+PASS Palette PNG is 38x1 / GPL has 38 colour entries
+PASS Left and right are independently rendered, not mirror copies
+PASS Bone lengths fixed: thigh 13 / shin 12 / upper arm 9 / forearm 7
+PASS Knees bend forward / no hyperextension
+PASS Pelvis stays centred at x=32 in local lateral coordinates
+PASS Run elbow angles within 65..110 degrees
+PASS Walk/run support foot world-space displacement is zero
+PASS Rasterized support shoe projection stays planted within 1 pixel
+PASS Contacts 0/4 and two brief run flight frames 3/7
+PASS Projected body centre drift <= 1 pixel within every loop
+PASS Atlas 512 x 2304, RGBA, <=4096 height
+PASS JSON has all 36 animations / 222 frames / expected FPS and loop
+PASS Frame size / anchor / hitbox / seat metadata
+PASS SpriteFrames: 1 external atlas / 222 AtlasTextures / 36 named animations
+PASS SpriteFrames regions / references / durations / FPS / loop match table
+PASS All atlas cells match rendered frames / unused cells transparent
+PASS Scene nearest / centered / anchor offset / idle autoplay
+PASS All 36 GIFs: 6x nearest, correct timing and loop behavior
+PASS Contact/model sheets at exact requested scales
+PASS Direction-specific px/cycle, speeds, contacts and run flight metadata
+PASS Godot headless import and actual scene load: 4.7.2.stable.arch_linux.ed1daf0bf; import=0, load=0
+
+26 PASS / 0 FAIL

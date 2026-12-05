@@ -1,0 +1,184 @@
+{
+  "frame_size": [
+    64,
+    64
+  ],
+  "atlas_size": [
+    512,
+    1664
+  ],
+  "anchor": [
+    32,
+    58
+  ],
+  "animations": {
+    "idle_front": {
+      "row": 0,
+      "frames": 6,
+      "fps": 5,
+      "loop": true
+    },
+    "idle_back": {
+      "row": 1,
+      "frames": 6,
+      "fps": 5,
+      "loop": true
+    },
+    "idle_left": {
+      "row": 2,
+      "frames": 6,
+      "fps": 5,
+      "loop": true
+    },
+    "idle_right": {
+      "row": 3,
+      "frames": 6,
+      "fps": 5,
+      "loop": true
+    },
+    "walk_front": {
+      "row": 4,
+      "frames": 8,
+      "fps": 8,
+      "loop": true
+    },
+    "walk_back": {
+      "row": 5,
+      "frames": 8,
+      "fps": 8,
+      "loop": true
+    },
+    "walk_left": {
+      "row": 6,
+      "frames": 8,
+      "fps": 8,
+      "loop": true
+    },
+    "walk_right": {
+      "row": 7,
+      "frames": 8,
+      "fps": 8,
+      "loop": true
+    },
+    "dash_front": {
+      "row": 8,
+      "frames": 7,
+      "fps": 20,
+      "loop": false
+    },
+    "dash_back": {
+      "row": 9,
+      "frames": 7,
+      "fps": 20,
+      "loop": false
+    },
+    "dash_left": {
+      "row": 10,
+      "frames": 7,
+      "fps": 20,
+      "loop": false
+    },
+    "dash_right": {
+      "row": 11,
+      "frames": 7,
+      "fps": 20,
+      "loop": false
+    },
+    "adjust_front": {
+      "row": 12,
+      "frames": 6,
+      "fps": 10,
+      "loop": false
+    },
+    "adjust_back": {
+      "row": 13,
+      "frames": 6,
+      "fps": 10,
+      "loop": false
+    },
+    "adjust_left": {
+      "row": 14,
+      "frames": 6,
+      "fps": 10,
+      "loop": false
+    },
+    "adjust_right": {
+      "row": 15,
+      "frames": 6,
+      "fps": 10,
+      "loop": false
+    },
+    "brace_front": {
+      "row": 16,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "brace_back": {
+      "row": 17,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "brace_left": {
+      "row": 18,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "brace_right": {
+      "row": 19,
+      "frames": 4,
+      "fps": 6,
+      "loop": true
+    },
+    "strain_front": {
+      "row": 20,
+      "frames": 6,
+      "fps": 6,
+      "loop": true
+    },
+    "strain_back": {
+      "row": 21,
+      "frames": 6,
+      "fps": 6,
+      "loop": true
+    },
+    "strain_left": {
+      "row": 22,
+      "frames": 6,
+      "fps": 6,
+      "loop": true
+    },
+    "strain_right": {
+      "row": 23,
+      "frames": 6,
+      "fps": 6,
+      "loop": true
+    },
+    "victory_front": {
+      "row": 24,
+      "frames": 8,
+      "fps": 10,
+      "loop": false
+    },
+    "defeat_front": {
+      "row": 25,
+      "frames": 8,
+      "fps": 8,
+      "loop": false
+    }
+  },
+  "dash": {
+    "duration_s": 0.35,
+    "frame_phases": [
+      "compress",
+      "drive",
+      "travel",
+      "travel",
+      "travel",
+      "brake",
+      "plant"
+    ]
+  }
+}

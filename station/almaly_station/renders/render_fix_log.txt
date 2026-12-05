@@ -1,0 +1,11 @@
+Станция Алмалы, исправленная версия.
+Устройство: OPTIX (GPU)
+Сэмплов: 256, разрешение 1920 x 1080
+fix_01_overview_fix1.png: 2.8 с
+fix_02_end_wall_neg_fix1.png: 38.0 с
+fix_03_end_wall_pos_fix1.png: 42.1 с
+fix_04_end_wall_neg_out_fix1.png: 6.1 с
+fix_05_passage_fix1.png: 36.4 с
+fix_06_side_tunnel_left_fix1.png: 32.2 с
+fix_07_end_wall_side_left_fix1.png: 32.0 с
+Всего: 189.6 с

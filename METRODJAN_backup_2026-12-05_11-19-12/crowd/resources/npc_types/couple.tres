@@ -1,0 +1,15 @@
+[gd_resource type="Resource" script_class="CrowdType" load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://crowd/scripts/crowd_type.gd" id="1_8sjxo"]
+
+[resource]
+script = ExtResource("1_8sjxo")
+id = &"couple"
+display_name = "Влюблённые"
+generator_model_id = &"couple"
+base_damage = 12.0
+aura_radius = 65.0
+aura_damage_per_second = 1.2
+skin_variants = 10
+upper_variants = 20
+lower_variants = 20

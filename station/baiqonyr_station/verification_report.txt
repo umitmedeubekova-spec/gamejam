@@ -1,0 +1,35 @@
+Platform length (m)                               104.000    104.000  OK
+Platform width (m)                                 15.200     15.200  OK
+Track axis distance (m)                            18.100     18.100  OK
+Rail gauge (m)                                      1.520      1.520  OK
+Passages per side                                  23.000     23.000  OK
+Passage pitch (m)                                   4.500      4.500  OK
+Passage width (m)                                   3.000      3.000  OK
+Passage height (m)                                  4.000      4.000  OK
+Arcade span (m)                                   104.000    104.000  OK
+Video wall tiles                                   16.000     16.000  OK
+Central clear width (m)                             7.600      7.600  OK
+Floor to crown (m)                                  6.800      6.800  OK
+Pylon thickness (m)                                 1.500      1.500  OK
+Platform strip width (m)                            2.300      2.300  OK
+Platform edge to track pylon face (m)               2.300      2.300  OK
+Platform edge to hall pylon face (m)                3.800      3.800  OK
+Escalator rise (m)                                 20.000     20.000  OK
+Escalator inclined length (m)                      40.000     40.000  OK
+Track hall width (m)                                7.500      7.500  OK
+Escalator step rise (m)                             0.200      0.200  OK
+Escalator step run (m)                              0.346      0.346  OK
+Arcade margin at Y=9 (m)                            1.000      1.000  OK
+Arcade margin at Y=113 (m)                          1.000      1.000  OK
+Collection Shell                                        -          -  OK
+Collection Pylons                                       -          -  OK
+Collection Floor                                        -          -  OK
+Collection Tracks                                       -          -  OK
+Collection Lighting                                     -          -  OK
+Collection VideoWall                                    -          -  OK
+Collection Escalator                                    -          -  OK
+Collection Cameras                                      -          -  OK
+Blue surrounds built                                   46         46  OK
+No trains/people/text                                   -          -  OK
+Total polygons: 49618, objects: 206
+RESULT: PASS

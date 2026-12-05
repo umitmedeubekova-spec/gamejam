@@ -1,0 +1,44 @@
+{
+  "slug": "moskva",
+  "source": "/home/margulanstein/Документы/gamejam/station/moskva_station/moskva_station.blend",
+  "glb": "/home/margulanstein/Документы/gamejam/projectmetrojan (1)/projectmetrojan/train3dasset/station_maps/moskva/moskva.glb",
+  "godot_spawn": [
+    -4.3428568840026855,
+    0.05000000074505806,
+    -0.0
+  ],
+  "bounds_blender_min": [
+    -13.721853256225586,
+    -71.44999694824219,
+    -1.559999942779541
+  ],
+  "bounds_blender_max": [
+    13.751116752624512,
+    71.44999694824219,
+    8.638265609741211
+  ],
+  "platform_slabs": 1,
+  "edge_guards": 2,
+  "collision_meshes": 194,
+  "normalization": {
+    "rotation_y_deg": 0,
+    "translation": [
+      -9.049999999999999,
+      1.12,
+      -0.0
+    ],
+    "platform_edge_x": -1.45,
+    "floor_y": 1.1,
+    "cut_x": -5.45,
+    "spawn": [
+      -2.95,
+      1.1500000000000001,
+      -0.0
+    ],
+    "long_axis": "Z",
+    "platform_width": 15.2,
+    "platform_length": 110.3,
+    "platform_source": "STR_platform_slab",
+    "scale": 1.0
+  }
+}

@@ -1,0 +1,44 @@
+{
+  "slug": "auezov",
+  "source": "/home/margulanstein/Документы/gamejam/station/auezov_station/auezov_station.blend",
+  "glb": "/home/margulanstein/Документы/gamejam/projectmetrojan (1)/projectmetrojan/train3dasset/station_maps/auezov/auezov.glb",
+  "godot_spawn": [
+    0.0,
+    0.05000000074505806,
+    -1.447619080543518
+  ],
+  "bounds_blender_min": [
+    -76.0,
+    -11.710000038146973,
+    -2.0999999046325684
+  ],
+  "bounds_blender_max": [
+    76.0,
+    11.710000038146973,
+    8.0
+  ],
+  "platform_slabs": 1,
+  "edge_guards": 2,
+  "collision_meshes": 177,
+  "normalization": {
+    "rotation_y_deg": 90,
+    "translation": [
+      -9.049999999999999,
+      1.1,
+      -0.0
+    ],
+    "platform_edge_x": -1.45,
+    "floor_y": 1.1,
+    "cut_x": -5.45,
+    "spawn": [
+      -2.95,
+      1.1500000000000001,
+      -0.0
+    ],
+    "long_axis": "Z",
+    "platform_width": 15.2,
+    "platform_length": 104.0,
+    "platform_source": "Floor_Main",
+    "scale": 1.0
+  }
+}

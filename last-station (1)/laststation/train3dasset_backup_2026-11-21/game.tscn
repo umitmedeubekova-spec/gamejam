@@ -1,0 +1,170 @@
+[gd_scene load_steps=9 format=3]
+
+[ext_resource type="Script" path="res://game.gd" id="1_game"]
+[ext_resource type="Script" path="res://atmosphere.gd" id="4_atmosphere"]
+[ext_resource type="PackedScene" path="res://metro_train_4cars.glb" id="2_train"]
+[ext_resource type="PackedScene" path="res://characters/student/student.tscn" id="3_student"]
+[ext_resource type="Texture2D" path="res://art/hud_map.png" id="5_map"]
+
+[sub_resource type="Environment" id="Environment_game"]
+background_mode = 1
+background_color = Color(0.027, 0.031, 0.043, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.66, 0.72, 0.86, 1)
+ambient_light_energy = 0.62
+tonemap_mode = 2
+glow_enabled = true
+glow_intensity = 0.6
+glow_bloom = 0.15
+ssao_enabled = false
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_stop"]
+atlas = ExtResource("5_map")
+region = Rect2(24, 0, 24, 24)
+
+[node name="Main" type="Node3D"]
+script = ExtResource("1_game")
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_game")
+
+[node name="Sun" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-58, 122, 0)
+light_color = Color(0.93, 0.96, 1, 1)
+light_energy = 0.85
+light_angular_distance = 1.4
+shadow_enabled = true
+directional_shadow_mode = 0
+directional_shadow_max_distance = 45.0
+
+[node name="Atmosphere" type="Node3D" parent="."]
+script = ExtResource("4_atmosphere")
+
+[node name="Train" parent="." instance=ExtResource("2_train")]
+
+[node name="Student" parent="." instance=ExtResource("3_student")]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 1.16, 34)
+
+[node name="Camera3D" type="Camera3D" parent="."]
+position = Vector3(6.39, 8.5, 34.0)
+rotation_degrees = Vector3(-45, 90, 0)
+fov = 37.85
+near = 0.05
+far = 200.0
+
+[node name="HUD" type="CanvasLayer" parent="."]
+
+[node name="Objective" type="Label" parent="HUD"]
+offset_left = 28.0
+offset_top = 20.0
+offset_right = 720.0
+offset_bottom = 54.0
+theme_override_colors/font_color = Color(0.55, 0.96, 1, 1)
+theme_override_font_sizes/font_size = 26
+text = "REACH THE LAST CAR"
+
+[node name="Progress" type="Label" parent="HUD"]
+offset_left = 28.0
+offset_top = 56.0
+offset_right = 720.0
+offset_bottom = 86.0
+theme_override_colors/font_color = Color(0.72, 0.78, 0.88, 1)
+theme_override_font_sizes/font_size = 18
+text = "CAR 1 / 4      70 m TO THE EXIT"
+
+[node name="StopIcon" type="TextureRect" parent="HUD"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -96.0
+offset_top = 18.0
+offset_right = -30.0
+offset_bottom = 84.0
+grow_horizontal = 0
+texture_filter = 1
+texture = SubResource("AtlasTexture_stop")
+expand_mode = 1
+stretch_mode = 5
+
+[node name="StopName" type="Label" parent="HUD"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -400.0
+offset_top = 26.0
+offset_right = -108.0
+offset_bottom = 52.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.93, 0.97, 1, 1)
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 2
+text = "RAIYMBEK BATYR"
+
+[node name="StopCaption" type="Label" parent="HUD"]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -400.0
+offset_top = 52.0
+offset_right = -108.0
+offset_bottom = 72.0
+grow_horizontal = 0
+theme_override_colors/font_color = Color(0.62, 0.68, 0.78, 1)
+theme_override_font_sizes/font_size = 14
+horizontal_alignment = 2
+text = "STARTING STOP"
+
+[node name="Prompt" type="Label" parent="HUD"]
+anchors_preset = 12
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_top = -104.0
+offset_bottom = -72.0
+grow_horizontal = 2
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.93, 0.97, 1, 1)
+theme_override_font_sizes/font_size = 20
+horizontal_alignment = 1
+
+[node name="Hint" type="Label" parent="HUD"]
+anchors_preset = 2
+anchor_top = 1.0
+anchor_bottom = 1.0
+offset_left = 28.0
+offset_top = -44.0
+offset_right = 900.0
+offset_bottom = -16.0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.62, 0.68, 0.78, 1)
+theme_override_font_sizes/font_size = 15
+text = "A / D  walk the car      W / S  step across      Shift  sprint      F  sit      E  doors      Q  headphones      R  restart      1-0  atmosphere"
+
+[node name="Tune" type="Label" parent="HUD"]
+anchors_preset = 3
+anchor_left = 1.0
+anchor_top = 1.0
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = -440.0
+offset_top = -40.0
+offset_right = -28.0
+offset_bottom = -14.0
+grow_horizontal = 0
+grow_vertical = 0
+theme_override_colors/font_color = Color(0.52, 0.58, 0.68, 1)
+theme_override_font_sizes/font_size = 14
+horizontal_alignment = 2
+text = "near side 6%   ceiling 0%      [  ]   ,  ."
+
+[node name="Banner" type="Label" parent="HUD"]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+theme_override_colors/font_color = Color(0.6, 1, 0.85, 1)
+theme_override_font_sizes/font_size = 40
+horizontal_alignment = 1
+vertical_alignment = 1

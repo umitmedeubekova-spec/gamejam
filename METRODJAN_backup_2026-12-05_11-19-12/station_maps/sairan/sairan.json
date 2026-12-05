@@ -1,0 +1,44 @@
+{
+  "slug": "sairan",
+  "source": "/home/margulanstein/Документы/gamejam/station/sairan_station/sairan_station.blend",
+  "glb": "/home/margulanstein/Документы/gamejam/projectmetrojan (1)/projectmetrojan/train3dasset/station_maps/sairan/sairan.glb",
+  "godot_spawn": [
+    -3.6190476417541504,
+    0.05400000140070915,
+    -0.0
+  ],
+  "bounds_blender_min": [
+    -12.25,
+    -72.19999694824219,
+    -6.825572967529297
+  ],
+  "bounds_blender_max": [
+    12.672294616699219,
+    72.19999694824219,
+    9.149999618530273
+  ],
+  "platform_slabs": 2,
+  "edge_guards": 4,
+  "collision_meshes": 248,
+  "normalization": {
+    "rotation_y_deg": 0,
+    "translation": [
+      -9.049999999999999,
+      1.1,
+      -0.0
+    ],
+    "platform_edge_x": -1.45,
+    "floor_y": 1.1,
+    "cut_x": -5.45,
+    "spawn": [
+      -2.95,
+      1.1500000000000001,
+      -0.0
+    ],
+    "long_axis": "Z",
+    "platform_width": 15.2,
+    "platform_length": 104.0,
+    "platform_source": "FLOOR_Platform_Slab",
+    "scale": 1.0
+  }
+}

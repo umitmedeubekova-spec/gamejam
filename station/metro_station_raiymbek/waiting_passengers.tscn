@@ -1,0 +1,44 @@
+[gd_scene format=3]
+
+[ext_resource type="SpriteFrames" path="res://assets/characters_real/student/student_frames.tres" id="1_student"]
+[ext_resource type="SpriteFrames" path="res://assets/characters_real/commuter/commuter_frames.tres" id="2_commuter"]
+
+[sub_resource type="CapsuleShape3D" id="Body"]
+height = 1.55
+radius = 0.24
+
+[node name="Passengers" type="StaticBody3D"]
+
+[node name="Reading" type="AnimatedSprite3D" parent="."]
+position = Vector3(-1.85, 0.89, 31.4)
+rotation = Vector3(0, 1.5707963, 0)
+pixel_size = 0.028
+texture_filter = 0
+alpha_cut = 1
+cast_shadow = 2
+shaded = true
+sprite_frames = ExtResource("2_commuter")
+animation = &"read_paper"
+autoplay = "read_paper"
+speed_scale = 0.75
+
+[node name="ReaderBody" type="CollisionShape3D" parent="."]
+position = Vector3(-1.85, 0.775, 31.4)
+shape = SubResource("Body")
+
+[node name="CheckingPhone" type="AnimatedSprite3D" parent="."]
+position = Vector3(-1.9, 0.865, -6.5)
+rotation = Vector3(0, 1.5707963, 0)
+pixel_size = 0.027
+texture_filter = 0
+alpha_cut = 1
+cast_shadow = 2
+shaded = true
+flip_h = true
+sprite_frames = ExtResource("1_student")
+animation = &"idle_phone"
+autoplay = "idle_phone"
+
+[node name="PhoneUserBody" type="CollisionShape3D" parent="."]
+position = Vector3(-1.9, 0.775, -6.5)
+shape = SubResource("Body")

@@ -1,0 +1,78 @@
+[gd_scene load_steps=4 format=3]
+
+[ext_resource type="PackedScene" path="res://station_maps/qalqaman/qalqaman.glb" id="1_map"]
+[ext_resource type="Script" path="res://station_tools/station_map.gd" id="2_map"]
+
+[sub_resource type="Environment" id="Environment_station"]
+background_mode = 1
+background_color = Color(0.006, 0.008, 0.012, 1)
+ambient_light_source = 2
+ambient_light_color = Color(0.55, 0.52, 0.48, 1)
+ambient_light_energy = 0.52
+tonemap_mode = 3
+glow_enabled = true
+glow_intensity = 0.35
+fog_enabled = true
+fog_light_color = Color(0.18, 0.20, 0.24, 1)
+fog_density = 0.004
+
+[node name="StationMap" type="Node3D"]
+script = ExtResource("2_map")
+slug = "qalqaman"
+display_name = "Калкаман"
+route_index = 11
+platform_edge_x = -1.450
+floor_y = 1.100
+cut_x = -5.450
+platform_width = 15.200
+platform_length = 123.567
+normalized_for_train = true
+player_spawn = NodePath("PlayerSpawn")
+
+[node name="Map" parent="." instance=ExtResource("1_map")]
+position = Vector3(-9.050000, 1.100000, -0.000000)
+rotation_degrees = Vector3(0, 90.0, 0)
+
+[node name="Platform_FloorBed" parent="Map"]
+visible = false
+
+[node name="PlayerSpawn" type="Marker3D" parent="."]
+position = Vector3(-2.950000, 1.150000, -0.000000)
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="."]
+environment = SubResource("Environment_station")
+
+[node name="Fill" type="DirectionalLight3D" parent="."]
+rotation_degrees = Vector3(-55, -25, 0)
+light_energy = 0.35
+shadow_enabled = false
+
+[node name="Lamp1" type="OmniLight3D" parent="."]
+position = Vector3(-5.450000, 5.300000, -48.191130)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 1.15
+omni_range = 34.0
+shadow_enabled = false
+
+[node name="Lamp2" type="OmniLight3D" parent="."]
+position = Vector3(-5.450000, 5.300000, -16.063710)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 1.15
+omni_range = 34.0
+shadow_enabled = false
+
+[node name="Lamp3" type="OmniLight3D" parent="."]
+position = Vector3(-5.450000, 5.300000, 16.063710)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 1.15
+omni_range = 34.0
+shadow_enabled = false
+
+[node name="Lamp4" type="OmniLight3D" parent="."]
+position = Vector3(-5.450000, 5.300000, 48.191130)
+light_color = Color(1, 0.86, 0.68, 1)
+light_energy = 1.15
+omni_range = 34.0
+shadow_enabled = false
+
+[editable path="Map"]

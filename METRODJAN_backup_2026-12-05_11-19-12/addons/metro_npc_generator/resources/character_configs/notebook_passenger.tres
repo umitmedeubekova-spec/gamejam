@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="MetroCharacterConfig" load_steps=2 format=3]
+[ext_resource type="Script" path="res://addons/metro_npc_generator/core/character_config.gd" id="1"]
+[resource]
+script = ExtResource("1")
+model_id = &"notebook_passenger"
+display_name = "Пассажир с тетрадью"
+scene_path = "res://assets/characters/notebook_passenger/notebook_passenger.tscn"
+frames_path = "res://assets/characters/notebook_passenger/notebook_passenger_frames.tres"
+mask_path = "res://addons/metro_npc_generator/masks/notebook_passenger_mask.png"
+upper_base = Color(0.7019607843137254, 0.5411764705882353, 0.2784313725490196, 1)
+lower_base = Color(0.3411764705882353, 0.25098039215686274, 0.2901960784313726, 1)
