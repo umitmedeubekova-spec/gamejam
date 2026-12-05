@@ -1,1 +1,2 @@
 "last-station (1)/laststation/train3dasset/Build/last-station.exe" filter=lfs diff=lfs merge=lfs -text
+"last-station (1)/laststation/train3dasset/Build/last-station.x86_64" filter=lfs diff=lfs merge=lfs -text
